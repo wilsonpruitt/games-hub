@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road Trip games</title>
+<meta name="description" content="Small games for the car: silly stories, twenty questions, car bingo and more. Free, no account, and they work with no signal.">
+<link rel="canonical" href="https://games.wrootlabs.com/roadtrip">
+<meta property="og:title" content="Road Trip games">
+<meta property="og:description" content="Small games for the car: silly stories, twenty questions, car bingo and more. Free, no account, and they work with no signal.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://games.wrootlabs.com/roadtrip">
+<meta property="og:image" content="https://games.wrootlabs.com/roadtrip/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Road Trip games for the car, from Wroot Labs Games">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="/roadtrip/manifest.json">
+<link rel="apple-touch-icon" href="/roadtrip/icon-180.png">
+<link rel="icon" href="/favicon.svg">
+<meta name="theme-color" content="#fbf3e4">
+<script defer src="/_vercel/insights/script.js"></script>
+<style>
+  :root{--bg:#fbf3e4;--ink:#2b2418;--muted:#776a52;--accent:#c4561a;--olive:#5c6b2a;--card:#fffdf7;--line:#e4d6ba}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 Georgia,serif}
+  main{max-width:36em;margin:0 auto;padding:16px 18px 48px}
+  h1{font-size:30px;margin:.3em 0}h2{font-size:25px;line-height:1.25;margin:.2em 0 .6em}
+  .muted{color:var(--muted);font-size:15px}
+  button{font:inherit;font-size:19px;border:2px solid var(--olive);background:var(--card);color:var(--ink);
+    border-radius:12px;padding:12px 18px;min-height:52px;cursor:pointer}
+  button.go{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:bold}
+  button.link{border:0;background:none;color:var(--olive);text-decoration:underline;padding:8px 0;min-height:44px}
+  button:disabled{opacity:.35;cursor:default}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  ul{list-style:none;padding:0}li{margin:0 0 10px}
+  li button{width:100%;text-align:left;border-color:var(--line)}
+  li span{display:block;color:var(--muted);font-size:14px}
+  .ask{font-size:40px;line-height:1.15;font-weight:bold;margin:.5em 0 .25em}
+  .hint{font-size:22px;color:var(--olive);min-height:1.5em;margin:0 0 .6em}
+  input{width:100%;font:inherit;font-size:30px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+  .row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}.row .go{flex:1}
+  .story{font-size:22px;line-height:1.6}
+  mark{background:#ffe2a8;color:inherit;font-weight:bold;border-radius:4px;padding:0 3px}
+  a.back{display:inline-block;color:var(--olive);padding:8px 0}
+  .stack{display:flex;flex-direction:column;gap:12px}.huge{min-height:110px;font-size:28px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 14px}
+  .cell{padding:6px 2px;min-height:86px;font-size:13px;line-height:1.2;border-color:var(--line)}
+  .cell b{display:block;font-size:30px;line-height:1.3}.cell.on{background:var(--olive);border-color:var(--olive);color:#fff}
+  .team{border-top:1px solid var(--line);padding:8px 0 14px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="/roadtrip/stories.js"></script>
+<script src="/roadtrip/games.js"></script>
+<script>
+"use strict";
+const KEY='blanks-v1', app=document.getElementById('app');
+const WORDS={
+ 'noun':['pickle','sock','trumpet','pancake','bathtub','cactus','meatball','umbrella'],
+ 'plural noun':['noodles','socks','marshmallows','accordions','potatoes','balloons'],
+ 'verb':['wiggle','sneeze','yodel','hop','burp','dance'],
+ 'verb ending in -ing':['wiggling','sneezing','yodeling','hopping','snoring','juggling'],
+ 'past-tense verb':['wiggled','sneezed','yodeled','hopped','snored','juggled'],
+ 'adjective':['squishy','stinky','sparkly','enormous','grumpy','fuzzy'],
+ 'adverb':['loudly','sleepily','sideways','politely','wildly','slowly'],
+ 'number':['3','17','42','100','999','1000000'],
+ 'animal':['platypus','walrus','llama','penguin','hamster','octopus'],
+ 'animals (more than one)':['platypuses','walruses','llamas','penguins','hamsters'],
+ 'body part':['elbow','nostril','belly button','eyebrow','big toe','ear'],
+ 'body parts (more than one)':['elbows','nostrils','eyebrows','big toes','knees'],
+ 'place':['bathroom','gas station','volcano','library','car wash','igloo']};
+const store={get(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}},
+  set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}};
+let fills=store.get(), story=null, at=0;
+
+function el(tag,attrs={},...kids){
+  const n=document.createElement(tag);
+  for(const [k,v] of Object.entries(attrs)) k==='onclick'?n.onclick=v:n.setAttribute(k,v);
+  n.append(...kids.filter(k=>k!=null));return n;
+}
+function show(...nodes){window.speechSynthesis?.cancel();app.replaceChildren(...nodes);scrollTo(0,0)}
+const ids=s=>Object.keys(s.blanks);
+const mine=s=>fills[s.id]||(fills[s.id]={});
+
+function home(){
+  const list=el('ul');
+  for(const s of STORIES){
+    const done=Object.keys(mine(s)).length;
+    list.append(el('li',{},el('button',{type:'button',onclick:()=>open(s)},s.title,
+      el('span',{},`${ids(s).length} words to shout · about ${Math.max(2,Math.round(s.words/120))} min`+(done&&done<ids(s).length?' · started':'')))));
+  }
+  show(el('a',{href:'#',class:'back'},'← Road Trip'),el('h1',{},'Blanks'),
+    el('p',{},'One person reads the prompts aloud. Everyone else shouts words. Then hear the story.'),
+    el('button',{type:'button',class:'go',id:'surprise',onclick:()=>open(STORIES[Math.random()*STORIES.length|0])},'Surprise me'),
+    list,
+    el('p',{class:'muted'},'Old public-domain stories: Aesop (1919) and McGuffey’s Second Reader (1879).'));
+}
+function open(s){
+  story=s;
+  const f=mine(s), next=ids(s).findIndex(b=>!f[b]);
+  if(next<0) return finish();
+  at=next;prompt();
+}
+const article=t=>/^[aeiou]/i.test(t)?'An ':'A ';
+function ask(type){
+  if(type.includes('(more than one)')) return type.startsWith('animal')?'Animals (more than one)':'Body parts (more than one)';
+  if(type==='plural noun') return 'A plural noun';
+  return article(type)+type;
+}
+function prompt(){
+  const list=ids(story), id=list[at], b=story.blanks[id], f=mine(story);
+  const input=el('input',{id:'word',type:'text',autocomplete:'off',autocapitalize:'none',enterkeyhint:'next',maxlength:'40','aria-labelledby':'ask hint'});
+  input.value=f[id]||'';
+  const go=(word)=>{f[id]=word;store.set(fills);at++;at<list.length?prompt():finish()};
+  const submit=()=>{const w=input.value.trim();w?go(w):input.focus()};
+  input.onkeydown=e=>{if(e.key==='Enter')submit()};
+  show(el('button',{type:'button',class:'link',onclick:home},'← Stories'),
+    el('div',{class:'muted'},`${story.title} · ${at+1} of ${list.length}`),
+    el('div',{class:'ask',id:'ask'},ask(b.type)),
+    el('p',{class:'hint',id:'hint'},b.hint?`Try: ${b.hint}`:''),
+    input,
+    el('div',{class:'row'},
+      el('button',{type:'button',id:'back',onclick:()=>{const w=input.value.trim();if(w){f[id]=w;store.set(fills)}at--;prompt()},...(at?{}:{disabled:''})},'Back'),
+      el('button',{type:'button',class:'go',id:'next',onclick:submit},at===list.length-1?'Hear it':'Next')),
+    el('button',{type:'button',class:'link',id:'skip',onclick:()=>{const p=WORDS[b.type]||WORDS.noun;go(p[Math.random()*p.length|0])}},'Skip: pick one for me'));
+  input.focus();
+}
+/* story as paragraphs of [text, isFilled] pieces; fixes "a"/"an" before a filled word */
+function build(s){
+  const f=mine(s), pieces=[];
+  for(const p of s.parts){
+    if(typeof p==='string'){pieces.push([p,false]);continue}
+    let w=f[p.b]||'___';
+    if(p.cap) w=w[0].toUpperCase()+w.slice(1);
+    const prev=pieces[pieces.length-1];
+    if(prev&&!prev[1]) prev[0]=prev[0].replace(/\b([Aa])n?( )$/,(m,a,sp)=>a+(/^([aeiou]|8|11(\D|$)|18(\D|$))/i.test(w)?'n':'')+sp);
+    pieces.push([w,true]);
+  }
+  const paras=[[]];
+  for(const [t,hit] of pieces) t.split('\n\n').forEach((bit,i)=>{if(i)paras.push([]);if(bit)paras[paras.length-1].push([bit,hit])});
+  return paras;
+}
+function finish(){
+  const paras=build(story);
+  const text=el('div',{class:'story',id:'story'},...paras.map(p=>el('p',{},...p.map(([t,hit])=>hit?el('mark',{},t):t))));
+  const synth=window.speechSynthesis;
+  let talking=false;
+  const read=synth&&el('button',{type:'button',class:'go',id:'read',onclick:()=>{
+    if(talking){talking=false;synth.cancel();read.textContent='Read it to me';return}
+    talking=true;read.textContent='Stop reading';synth.cancel();
+    const all=[story.title+'.',...paras.map(p=>p.map(x=>x[0]).join(''))].join(' ');
+    const lines=all.match(/[^.!?]+[.!?]*["”']*\s*/g)||[all];   /* short pieces: long ones get cut off */
+    lines.forEach((line,i)=>{const u=new SpeechSynthesisUtterance(line);u.rate=.95;
+      if(i===lines.length-1)u.onend=()=>{talking=false;read.textContent='Read it to me'};synth.speak(u)});
+  }},'Read it to me');
+  show(el('button',{type:'button',class:'link',onclick:home},'← Stories'),
+    el('h2',{},story.title),read||null,text,
+    el('p',{class:'muted'},`${story.source}, ${story.year}`),
+    el('div',{class:'row'},
+      el('button',{type:'button',id:'again',onclick:()=>{delete fills[story.id];store.set(fills);open(story)}},'Again with new words'),
+      el('button',{type:'button',class:'go',id:'another',onclick:home},'Another story')));
+}
+const GAMES=[['blanks','Blanks','Shout words, hear the silly story',home],
+  ['twenty','Twenty Questions','A secret thing, or just keep count',twenty],
+  ['number','Guess the Number','1 to 1,000. Higher or lower?',number],
+  ['rather','Would You Rather','Pick one and say why',rather],
+  ['bingo','Car Bingo','Spot it out the window',bingo],
+  ['alphabet','Alphabet Hunt','Race from A to Z',alphabet],
+  ['blitz','Category Blitz','A letter and a category',blitz],
+  ['chain','Story Chain','Make it up together',chain]];
+function menu(){
+  show(el('h1',{},'Road Trip'),el('p',{},'Small games for a long drive.'),
+    el('ul',{},...GAMES.map(([id,name,line])=>el('li',{},el('button',{type:'button',id:'g-'+id,onclick:()=>{location.hash=id}},name,el('span',{},line))))));
+}
+function route(){const g=GAMES.find(x=>'#'+x[0]===location.hash);g?g[3]():menu()}
+addEventListener('hashchange',route);
+route();
+</script>
+<script>
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.register('/roadtrip-sw.js',{scope:'/roadtrip'}).then(()=>navigator.serviceWorker.ready).then(()=>{
+    const add=()=>{const m=document.getElementById('g-blanks');if(m&&!document.getElementById('saved'))
+      document.getElementById('app').append(el('p',{class:'muted',id:'saved'},'Saved on this phone: works with no signal. Add it to your home screen to keep it. ',
+        el('a',{href:'/roadtrip/LICENSES.txt'},'Credits'),' · ',el('a',{href:'/'},'More games')))};
+    new MutationObserver(add).observe(document.getElementById('app'),{childList:true});add();
+  }).catch(()=>{});
+}
+</script>
+</body>
+</html>
