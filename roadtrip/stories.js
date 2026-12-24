@@ -1222,5 +1222,2515 @@ const STORIES=[
     "was": "tree"
    }
   }
+ },
+ {
+  "id": "belling-the-cat",
+  "title": "Belling the Cat",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 211,
+  "parts": [
+   "The Mice once called a meeting to decide on a plan to free themselves of their enemy, the Cat. At least they wished to find some way of knowing when she was coming, so they might have time to run away. Indeed, something had to be done, for they lived in such constant fear of her ",
+   {
+    "b": "b1"
+   },
+   " that they hardly dared stir from their dens by night or day.\n\nMany plans were discussed, but none of them was thought good enough. At last a very young Mouse got up and said:\n\n\"I have a plan that seems very ",
+   {
+    "b": "b2"
+   },
+   ", but I know it will be successful. All we have to do is to hang a ",
+   {
+    "b": "b3"
+   },
+   " about the Cat's neck. When we hear the ",
+   {
+    "b": "b3"
+   },
+   " ",
+   {
+    "b": "b4"
+   },
+   " we will know immediately that our enemy is coming.\"\n\nAll the Mice were much ",
+   {
+    "b": "b5"
+   },
+   " that they had not thought of such a plan before. But in the midst of the rejoicing over their good fortune, an old Mouse arose and said:\n\n\"I will say that the plan of the young Mouse is very good. But let me ask one ",
+   {
+    "b": "b6"
+   },
+   ": Who will ",
+   {
+    "b": "b3"
+   },
+   " the Cat?\"\n\nIt is one thing to say that something should be done, but quite a different matter to do it."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "body parts (more than one)",
+    "was": "claws"
+   },
+   "b2": {
+    "type": "adjective",
+    "was": "simple",
+    "hint": "a word for how a slug feels"
+   },
+   "b3": {
+    "type": "noun",
+    "was": "bell",
+    "hint": "something you'd find in a junk drawer"
+   },
+   "b4": {
+    "type": "verb ending in -ing",
+    "was": "ringing"
+   },
+   "b5": {
+    "type": "adjective",
+    "was": "surprised"
+   },
+   "b6": {
+    "type": "noun",
+    "was": "question"
+   }
+  }
+ },
+ {
+  "id": "the-fox-and-the-crow",
+  "title": "The Fox and the Crow",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 281,
+  "parts": [
+   "One bright morning as the Fox was following his sharp nose through the wood in search of a bite to eat, he saw a Crow on the limb of a tree overhead. This was by no means the first Crow the Fox had ever seen. What caught his attention this time and made him stop for a second look, was that the lucky Crow held a bit of ",
+   {
+    "b": "b1"
+   },
+   " in her beak.\n\n\"No need to search any farther,\" thought ",
+   {
+    "b": "b2"
+   },
+   " Master Fox. \"Here is a dainty bite for my ",
+   {
+    "b": "b3"
+   },
+   ".\"\n\nUp he trotted to the foot of the tree in which the Crow was sitting, and looking up ",
+   {
+    "b": "b4"
+   },
+   ", he cried, \"Good-morning, beautiful creature!\"\n\nThe Crow, her head cocked on one side, watched the Fox suspiciously. But she kept her beak tightly closed on the ",
+   {
+    "b": "b1"
+   },
+   " and did not return his greeting.\n\n\"What a charming creature she is!\" said the Fox. \"How her ",
+   {
+    "b": "b5"
+   },
+   " shine! What a beautiful form and what splendid ",
+   {
+    "b": "b6"
+   },
+   "! Such a wonderful Bird should have a very lovely voice, since everything else about her is so perfect. Could she ",
+   {
+    "b": "b7"
+   },
+   " just one song, I know I should hail her Queen of Birds.\"\n\nListening to these flattering words, the Crow forgot all her suspicion, and also her ",
+   {
+    "b": "b3"
+   },
+   ". She wanted very much to be called Queen of Birds.\n\nSo she ",
+   {
+    "b": "b8"
+   },
+   " her beak wide to utter her loudest caw, and down fell the ",
+   {
+    "b": "b1"
+   },
+   " straight into the Fox's open ",
+   {
+    "b": "b9"
+   },
+   ".\n\n\"Thank you,\" said Master Fox sweetly, as he walked off. \"Though it is cracked, you have a voice sure enough. But where are your wits?\"\n\nThe flatterer lives at the expense of those who will listen to him."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "noun",
+    "was": "cheese",
+    "hint": "something you'd find in a fridge"
+   },
+   "b2": {
+    "type": "adjective",
+    "was": "sly"
+   },
+   "b3": {
+    "type": "noun",
+    "was": "breakfast"
+   },
+   "b4": {
+    "type": "adverb",
+    "was": "admiringly"
+   },
+   "b5": {
+    "type": "plural noun",
+    "was": "feathers"
+   },
+   "b6": {
+    "type": "body parts (more than one)",
+    "was": "wings"
+   },
+   "b7": {
+    "type": "verb",
+    "was": "sing"
+   },
+   "b8": {
+    "type": "past-tense verb",
+    "was": "opened"
+   },
+   "b9": {
+    "type": "body part",
+    "was": "mouth"
+   }
+  }
+ },
+ {
+  "id": "bubbles",
+  "title": "Bubbles",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 162,
+  "parts": [
+   "The boys have come out on the porch to blow bubbles. The old ",
+   {
+    "b": "b1"
+   },
+   " is asleep on the mat by the door.\n\n\"Ha! ha!\" laughs Robert, as a bubble comes down ",
+   {
+    "b": "b2"
+   },
+   " on the old ",
+   {
+    "b": "b1"
+   },
+   "'s back, and does not ",
+   {
+    "b": "b3"
+   },
+   ".\n\nWillie tries to make his bubble do the same. This time it comes down on the ",
+   {
+    "b": "b1"
+   },
+   "'s face, and makes her ",
+   {
+    "b": "b4"
+   },
+   ".\n\n\"She would rather wash her face without soap,\" says Harry. \"Now let us see who can make the ",
+   {
+    "b": "b5"
+   },
+   " bubble.\"\n\n\"Mine is the biggest,\" says Robert. \"See how high it ",
+   {
+    "b": "b6"
+   },
+   " in the air! I can see--ah! it has burst.\"\n\n\"I can see the house and the trees and the sky in mine,\" says Willie; \"and such beautiful colors.\"\n\n\"How many, Willie?\"\n\n\"Red, one; blue, two; there--they are all out. Let us try again.\"\n\n\"I know how many colors there are,\" says Harry. \"Just as many as there are in the ",
+   {
+    "b": "b7"
+   },
+   ".\"\n\n\"Do you know how many that is?\""
+  ],
+  "blanks": {
+   "b1": {
+    "type": "animal",
+    "was": "cat",
+    "hint": "something you'd see at the zoo"
+   },
+   "b2": {
+    "type": "adverb",
+    "was": "softly"
+   },
+   "b3": {
+    "type": "verb",
+    "was": "burst"
+   },
+   "b4": {
+    "type": "verb",
+    "was": "sneeze"
+   },
+   "b5": {
+    "type": "adjective",
+    "was": "biggest"
+   },
+   "b6": {
+    "type": "verb",
+    "was": "floats"
+   },
+   "b7": {
+    "type": "noun",
+    "was": "rainbow"
+   }
+  }
+ },
+ {
+  "id": "the-bear-and-the-bees",
+  "title": "The Bear and the Bees",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 153,
+  "parts": [
+   "A Bear roaming the woods in search of berries happened on a fallen tree in which a swarm of Bees had stored their honey. The Bear began to ",
+   {
+    "b": "b1"
+   },
+   " around the log very carefully to find out if the Bees were at home. Just then one of the swarm came home from the clover field with a load of sweets. Guessing what the Bear was after, the Bee flew at him, ",
+   {
+    "b": "b2"
+   },
+   " him sharply and then disappeared into the hollow log.\n\nThe Bear lost his ",
+   {
+    "b": "b3"
+   },
+   " in an instant, and sprang upon the log tooth and ",
+   {
+    "b": "b4"
+   },
+   ", to destroy the nest. But this only brought out the ",
+   {
+    "b": "b5"
+   },
+   " swarm. The poor Bear had to take to his ",
+   {
+    "b": "b6"
+   },
+   ", and he was able to save himself only by diving into a ",
+   {
+    "b": "b7"
+   },
+   " of water.\n\nIt is wiser to bear a single injury in silence than to provoke a thousand by flying into a rage."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "verb",
+    "was": "nose"
+   },
+   "b2": {
+    "type": "past-tense verb",
+    "was": "stung"
+   },
+   "b3": {
+    "type": "noun",
+    "was": "temper"
+   },
+   "b4": {
+    "type": "noun",
+    "was": "claw"
+   },
+   "b5": {
+    "type": "adjective",
+    "was": "whole"
+   },
+   "b6": {
+    "type": "body parts (more than one)",
+    "was": "heels"
+   },
+   "b7": {
+    "type": "place",
+    "was": "pool"
+   }
+  }
+ },
+ {
+  "id": "the-wolf-and-the-kid",
+  "title": "The Wolf and the Kid",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 285,
+  "parts": [
+   "There was once a little Kid whose growing horns made him think he was a grown-up Billy Goat and able to take care of himself. So one evening when the flock started home from the pasture and his mother called, the Kid paid no heed and kept right on nibbling the tender ",
+   {
+    "b": "b1"
+   },
+   ". A little later when he lifted his head, the flock was gone.\n\nHe was all alone. The sun was sinking. Long ",
+   {
+    "b": "b2"
+   },
+   " came creeping over the ground. A chilly little wind came creeping with them making scary noises in the ",
+   {
+    "b": "b1"
+   },
+   ". The Kid ",
+   {
+    "b": "b3"
+   },
+   " as he thought of the terrible Wolf. Then he started wildly over the field, bleating for his mother. But not half-way, near a clump of trees, there was the Wolf!\n\nThe Kid knew there was little hope for him.\n\n\"Please, Mr. Wolf,\" he said trembling, \"I know you are going to eat me. But first please pipe me a ",
+   {
+    "b": "b4"
+   },
+   ", for I want to dance and be merry as long as I can.\"\n\nThe Wolf liked the idea of a little music before eating, so he struck up a merry ",
+   {
+    "b": "b4"
+   },
+   " and the Kid ",
+   {
+    "b": "b5"
+   },
+   " and frisked gaily.\n\nMeanwhile, the flock was moving slowly homeward. In the still evening air the Wolf's piping carried far. The Shepherd Dogs pricked up their ",
+   {
+    "b": "b6"
+   },
+   ". They recognized the song the Wolf sings before a feast, and in a moment they were racing back to the pasture. The Wolf's song ended suddenly, and as he ran, with the Dogs at his heels, he called himself a ",
+   {
+    "b": "b7"
+   },
+   " for turning piper to please a Kid, when he should have stuck to his ",
+   {
+    "b": "b8"
+   },
+   "'s trade.\n\nDo not let anything turn you from your purpose."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "noun",
+    "was": "grass"
+   },
+   "b2": {
+    "type": "plural noun",
+    "was": "shadows"
+   },
+   "b3": {
+    "type": "past-tense verb",
+    "was": "shivered"
+   },
+   "b4": {
+    "type": "noun",
+    "was": "tune"
+   },
+   "b5": {
+    "type": "past-tense verb",
+    "was": "leaped"
+   },
+   "b6": {
+    "type": "body parts (more than one)",
+    "was": "ears"
+   },
+   "b7": {
+    "type": "noun",
+    "was": "fool",
+    "hint": "a silly thing to call someone"
+   },
+   "b8": {
+    "type": "noun",
+    "was": "butcher",
+    "hint": "a job a grown-up might have"
+   }
+  }
+ },
+ {
+  "id": "two-dogs",
+  "title": "Two Dogs",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 224,
+  "parts": [
+   "James White has two dogs. One is a Newfoundland dog, and the other is a Scotch terrier.\n\nThe Newfoundland is a large, noble fellow. He is black, with a white ",
+   {
+    "b": "b1"
+   },
+   ", and with long, shaggy hair. His name is Sport.\n\nSport is a good watchdog, and a kind playfellow. Every night he ",
+   {
+    "b": "b2"
+   },
+   " the house while James and his father are asleep.\n\nIn the daytime, James often uses Sport for his horse. He has a little ",
+   {
+    "b": "b3"
+   },
+   ", and a set of small harness which just fits the dog.\n\nHe hitches Sport to this ",
+   {
+    "b": "b3"
+   },
+   ", and ",
+   {
+    "b": "b4"
+   },
+   " over the country. In this way, he can go almost as fast as his father with the old family horse.\n\nThe name of James's Scotch terrier is Dodger. He is called Dodger because he ",
+   {
+    "b": "b5"
+   },
+   " about so friskily. He is up on a chair, under the ",
+   {
+    "b": "b6"
+   },
+   ", behind the door, down cellar, and out in the yard,--all in a minute.\n\nDodger has very bright ",
+   {
+    "b": "b7"
+   },
+   ", and he does many funny things. He likes to put his paws up on the crib, and watch the baby.\n\nThe other day he took baby's red ",
+   {
+    "b": "b8"
+   },
+   ", and had great fun with it; but he spoiled it in his play, and James had to ",
+   {
+    "b": "b9"
+   },
+   " him.\n\nEveryone likes to see James White with his two dogs. They always seem very happy together."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "noun",
+    "was": "spot",
+    "hint": "something in a toy box"
+   },
+   "b2": {
+    "type": "verb",
+    "was": "guards"
+   },
+   "b3": {
+    "type": "noun",
+    "was": "wagon"
+   },
+   "b4": {
+    "type": "verb",
+    "was": "drives"
+   },
+   "b5": {
+    "type": "verb",
+    "was": "jumps"
+   },
+   "b6": {
+    "type": "noun",
+    "was": "table"
+   },
+   "b7": {
+    "type": "body parts (more than one)",
+    "was": "eyes"
+   },
+   "b8": {
+    "type": "noun",
+    "was": "stocking",
+    "hint": "something you'd wear"
+   },
+   "b9": {
+    "type": "verb",
+    "was": "scold"
+   }
+  }
+ },
+ {
+  "id": "mercury-and-the-woodman",
+  "title": "Mercury and the Woodman",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 435,
+  "parts": [
+   "A poor Woodman was cutting down a tree near the edge of a deep pool in the forest. It was late in the day and the Woodman was tired. He had been working since sunrise and his strokes were not so sure as they had been early that morning. Thus it happened that the axe slipped and flew out of his ",
+   {
+    "b": "b1"
+   },
+   " into the pool.\n\nThe Woodman was in despair. The axe was all he possessed with which to make a living, and he had not money enough to buy a new one. As he stood wringing his ",
+   {
+    "b": "b1"
+   },
+   " and ",
+   {
+    "b": "b2"
+   },
+   ", the god Mercury suddenly appeared and asked what the trouble was. The Woodman told what had happened, and straightway the kind Mercury ",
+   {
+    "b": "b3"
+   },
+   " into the pool. When he came up again he held a wonderful ",
+   {
+    "b": "b4"
+   },
+   " axe.\n\n\"Is this your axe?\" Mercury asked the Woodman.\n\n\"No,\" answered the honest Woodman, \"that is not my axe.\"\n\nMercury laid the golden axe on the ",
+   {
+    "b": "b5"
+   },
+   " and sprang back into the pool. This time he brought up an axe of ",
+   {
+    "b": "b6"
+   },
+   ", but the Woodman declared again that his axe was just an ordinary one with a ",
+   {
+    "b": "b7"
+   },
+   " handle.\n\nMercury dived down for the third time, and when he came up again he had the very axe that had been lost.\n\nThe poor Woodman was very glad that his axe had been found and could not thank the kind god enough. Mercury was greatly pleased with the Woodman's honesty.\n\n\"I admire your honesty,\" he said, \"and as a reward you may have all three axes, the gold and the silver as well as your own.\"\n\nThe happy Woodman returned to his home with his treasures, and soon the story of his good fortune was known to everybody in the ",
+   {
+    "b": "b8"
+   },
+   ". Now there were several Woodmen in the ",
+   {
+    "b": "b8"
+   },
+   " who believed that they could easily win the same good fortune. They hurried out into the woods, one here, one there, and hiding their axes in the ",
+   {
+    "b": "b9"
+   },
+   ", pretended they had lost them. Then they wept and ",
+   {
+    "b": "b10"
+   },
+   " and called on Mercury to help them.\n\nAnd indeed, Mercury did appear, first to this one, then to that. To each one he showed an axe of gold, and each one eagerly ",
+   {
+    "b": "b11"
+   },
+   " it to be the one he had lost. But Mercury did not give them the golden axe. Oh no! Instead he gave them each a hard ",
+   {
+    "b": "b12"
+   },
+   " over the head with it and sent them home. And when they returned next day to look for their own axes, they were nowhere to be found.\n\nHonesty is the best policy."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "body parts (more than one)",
+    "was": "hands"
+   },
+   "b2": {
+    "type": "verb ending in -ing",
+    "was": "weeping"
+   },
+   "b3": {
+    "type": "past-tense verb",
+    "was": "dived"
+   },
+   "b4": {
+    "type": "adjective",
+    "was": "golden"
+   },
+   "b5": {
+    "type": "place",
+    "was": "bank"
+   },
+   "b6": {
+    "type": "adjective",
+    "was": "silver"
+   },
+   "b7": {
+    "type": "adjective",
+    "was": "wooden"
+   },
+   "b8": {
+    "type": "place",
+    "was": "village",
+    "hint": "a room in a house"
+   },
+   "b9": {
+    "type": "plural noun",
+    "was": "bushes"
+   },
+   "b10": {
+    "type": "past-tense verb",
+    "was": "wailed"
+   },
+   "b11": {
+    "type": "past-tense verb",
+    "was": "claimed"
+   },
+   "b12": {
+    "type": "noun",
+    "was": "whack",
+    "hint": "a noise or a bonk"
+   }
+  }
+ },
+ {
+  "id": "the-heron",
+  "title": "The Heron",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 153,
+  "parts": [
+   "A Heron was walking sedately along the bank of a stream, his eyes on the clear water, and his long neck and pointed bill ready to snap up a likely morsel for his breakfast. The clear water swarmed with ",
+   {
+    "b": "b1"
+   },
+   ", but Master Heron was hard to please that ",
+   {
+    "b": "b2"
+   },
+   ".\n\n\"No small fry for me,\" he said. \"Such ",
+   {
+    "b": "b3"
+   },
+   " fare is not fit for a Heron.\"\n\nNow a fine young Perch swam near.\n\n\"No indeed,\" said the Heron. \"I wouldn't even trouble to open my ",
+   {
+    "b": "b4"
+   },
+   " for anything like that!\"\n\nAs the sun rose, the ",
+   {
+    "b": "b1"
+   },
+   " left the ",
+   {
+    "b": "b5"
+   },
+   " water near the shore and swam below into the ",
+   {
+    "b": "b6"
+   },
+   " depths toward the middle. The Heron saw no more ",
+   {
+    "b": "b1"
+   },
+   ", and very glad was he at last to breakfast on a tiny ",
+   {
+    "b": "b7",
+    "cap": true
+   },
+   ".\n\nDo not be too hard to suit or you may have to be content with the worst or with nothing at all."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "animals (more than one)",
+    "was": "fish",
+    "hint": "creatures that live at the zoo"
+   },
+   "b2": {
+    "type": "noun",
+    "was": "morning"
+   },
+   "b3": {
+    "type": "adjective",
+    "was": "scanty"
+   },
+   "b4": {
+    "type": "body part",
+    "was": "beak"
+   },
+   "b5": {
+    "type": "adjective",
+    "was": "shallow"
+   },
+   "b6": {
+    "type": "adjective",
+    "was": "cool"
+   },
+   "b7": {
+    "type": "animal",
+    "was": "snail"
+   }
+  }
+ },
+ {
+  "id": "puss-and-her-kittens",
+  "title": "Puss and her Kittens",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 209,
+  "parts": [
+   "Puss, with her three kittens, had lived in the coal cellar; but one day she thought she would carry them to the attic.\n\nThe ",
+   {
+    "b": "b1"
+   },
+   " thought that was not the proper place for them; so she carried them back to the cellar.\n\nPuss was certain that she wanted them in the attic; so she carried them there again and again, five, six, seven, --yes, a dozen times; for each time the ",
+   {
+    "b": "b1"
+   },
+   " took them back to the cellar.\n\nPoor puss was nearly ",
+   {
+    "b": "b2"
+   },
+   " out, and could carry them no longer.\n\nSuddenly she went away. Where do you think she went?\n\nShe was ",
+   {
+    "b": "b3"
+   },
+   " a long time. When she returned, she had a ",
+   {
+    "b": "b4"
+   },
+   " cat with her that we had never seen before.\n\nShe seemed to tell him all about her great ",
+   {
+    "b": "b5"
+   },
+   ", and he listened to her story.\n\nThen the strange cat took the little kittens, one by one, and carried them to the attic. After this he went away, and we have never seen him since.\n\nThe ",
+   {
+    "b": "b1"
+   },
+   " then left the kittens in the attic, for she saw how ",
+   {
+    "b": "b6"
+   },
+   " puss was to have them stay there.\n\nWas not the strange cat kind to puss? This lesson should teach children to be ever ready to help one another."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "noun",
+    "was": "servant"
+   },
+   "b2": {
+    "type": "adjective",
+    "was": "tired"
+   },
+   "b3": {
+    "type": "adjective",
+    "was": "gone"
+   },
+   "b4": {
+    "type": "adjective",
+    "was": "strange"
+   },
+   "b5": {
+    "type": "noun",
+    "was": "trouble"
+   },
+   "b6": {
+    "type": "adjective",
+    "was": "anxious"
+   }
+  }
+ },
+ {
+  "id": "the-dog-the-cock-and-the-fox",
+  "title": "The Dog, the Cock, and the Fox",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 306,
+  "parts": [
+   "A Dog and a Cock, who were the best of friends, wished very much to see something of the world. So they decided to leave the ",
+   {
+    "b": "b1"
+   },
+   " and to set out into the world along the road that led to the ",
+   {
+    "b": "b2"
+   },
+   ". The two comrades traveled along in the very best of spirits and without meeting any adventure to speak of.\n\nAt nightfall the Cock, looking for a place to ",
+   {
+    "b": "b3"
+   },
+   ", as was his custom, spied nearby a hollow tree that he thought would do very nicely for a night's lodging. The Dog could creep inside and the Cock would fly up on one of the ",
+   {
+    "b": "b4"
+   },
+   ". So said, so done, and both slept very ",
+   {
+    "b": "b5"
+   },
+   ".\n\nWith the first glimmer of dawn the Cock awoke. For the moment he forgot just where he was. He thought he was still in the ",
+   {
+    "b": "b1"
+   },
+   " where it had been his duty to arouse the household at daybreak. So standing on tip-toes he ",
+   {
+    "b": "b6"
+   },
+   " his wings and crowed lustily. But instead of awakening the farmer, he awakened a Fox not far off in the wood. The Fox immediately had rosy visions of a very delicious ",
+   {
+    "b": "b7"
+   },
+   ". Hurrying to the tree where the Cock was roosting, he said very ",
+   {
+    "b": "b8"
+   },
+   ":\n\n\"A hearty welcome to our ",
+   {
+    "b": "b2"
+   },
+   ", honored sir. I cannot tell you how glad I am to see you here. I am quite sure we shall become the closest of friends.\"\n\n\"I feel highly flattered, kind sir,\" replied the Cock slyly. \"If you will please go around to the ",
+   {
+    "b": "b9"
+   },
+   " of my house at the foot of the tree, my porter will let you in.\"\n\nThe ",
+   {
+    "b": "b10"
+   },
+   " but unsuspecting Fox, went around the tree as he was told, and in a twinkling the Dog had seized him.\n\nThose who try to deceive may expect to be paid in their own coin."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "place",
+    "was": "farmyard"
+   },
+   "b2": {
+    "type": "place",
+    "was": "woods"
+   },
+   "b3": {
+    "type": "verb",
+    "was": "roost"
+   },
+   "b4": {
+    "type": "plural noun",
+    "was": "branches"
+   },
+   "b5": {
+    "type": "adverb",
+    "was": "comfortably"
+   },
+   "b6": {
+    "type": "past-tense verb",
+    "was": "flapped"
+   },
+   "b7": {
+    "type": "noun",
+    "was": "breakfast",
+    "hint": "a meal or something you eat"
+   },
+   "b8": {
+    "type": "adverb",
+    "was": "politely"
+   },
+   "b9": {
+    "type": "noun",
+    "was": "door"
+   },
+   "b10": {
+    "type": "adjective",
+    "was": "hungry"
+   }
+  }
+ },
+ {
+  "id": "the-fox-and-the-goat",
+  "title": "The Fox and the Goat",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 183,
+  "parts": [
+   "A Fox fell into a well, and though it was not very deep, he found that he could not get out again. After he had been in the well a long time, a ",
+   {
+    "b": "b1"
+   },
+   " Goat came by. The Goat thought the Fox had gone down to ",
+   {
+    "b": "b2"
+   },
+   ", and so he asked if the water was good.\n\n\"The finest in the whole country,\" said the ",
+   {
+    "b": "b3"
+   },
+   " Fox, \"jump in and try it. There is more than enough for both of us.\"\n\nThe thirsty Goat immediately ",
+   {
+    "b": "b4"
+   },
+   " in and began to drink. The Fox just as quickly jumped on the Goat's ",
+   {
+    "b": "b5"
+   },
+   " and leaped from the tip of the Goat's ",
+   {
+    "b": "b6"
+   },
+   " out of the well.\n\nThe foolish Goat now saw what a plight he had got into, and begged the Fox to help him out. But the Fox was already on his way to the ",
+   {
+    "b": "b7"
+   },
+   ".\n\n\"If you had as much sense as you have ",
+   {
+    "b": "b8"
+   },
+   ", old fellow,\" he said as he ran, \"you would have been more cautious about finding a way to get out again before you jumped in.\"\n\nLook before you leap."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "adjective",
+    "was": "thirsty"
+   },
+   "b2": {
+    "type": "verb",
+    "was": "drink"
+   },
+   "b3": {
+    "type": "adjective",
+    "was": "crafty"
+   },
+   "b4": {
+    "type": "past-tense verb",
+    "was": "jumped"
+   },
+   "b5": {
+    "type": "body part",
+    "was": "back"
+   },
+   "b6": {
+    "type": "body parts (more than one)",
+    "was": "horns"
+   },
+   "b7": {
+    "type": "place",
+    "was": "woods"
+   },
+   "b8": {
+    "type": "noun",
+    "was": "beard",
+    "hint": "something hairy or fuzzy"
+   }
+  }
+ },
+ {
+  "id": "mamma-s-present",
+  "title": "Mamma's Present",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 280,
+  "parts": [
+   "Jessie played a good joke on her mamma. This is the way she did it.\n\nJessie had gone to the woods with Jamie and Joe to get green ",
+   {
+    "b": "b1"
+   },
+   " to trim up the house for Christmas. She wore her little ",
+   {
+    "b": "b2"
+   },
+   ", her white furs, and her red leggings.\n\nShe was a ",
+   {
+    "b": "b3"
+   },
+   " little girl, indeed; but she felt sad this morning because her mother had said, \"The children will all have Christmas presents, but I don't expect any for myself. We are too poor this year.\"\n\nWhen Jessie told her brothers this, they all talked about it a great deal. \"Such a good, kind mamma, and no Christmas present! It's too bad.\"\n\n\"I don't like it,\" said little Jessie, with a ",
+   {
+    "b": "b4"
+   },
+   " in her eye.\n\n\"Oh, she has you,\" said Joe.\n\n\"But I am not something new,\" said Jessie.\n\n\"Well, you will be new, Jessie,\" said Joe, \"when you get back. She has not seen you for an hour.\"\n\nJessie jumped and laughed. \"Then put me in the ",
+   {
+    "b": "b5"
+   },
+   ", and carry me to mamma, and say, 'I am her Christmas present.' \"\n\nSo they set her in the ",
+   {
+    "b": "b5"
+   },
+   ", and put green ",
+   {
+    "b": "b1"
+   },
+   " all around her. It was a jolly ride. They set her down on the ",
+   {
+    "b": "b6"
+   },
+   ", and went in and said, \"There's a Christmas present out there for you, mamma.\"\n\nMamma went and looked, and there, in a ",
+   {
+    "b": "b5"
+   },
+   " of green ",
+   {
+    "b": "b1"
+   },
+   ", sat her own little ",
+   {
+    "b": "b7"
+   },
+   " girl.\n\n\"Just the very thing I wanted most,\" said mamma.\n\n\"Then, dear mamma,\" said Jessie, bounding out of her leafy nest, \"I should think it would be Christmas for mammas all the time, for they see their little girls every day.\""
+  ],
+  "blanks": {
+   "b1": {
+    "type": "plural noun",
+    "was": "branches"
+   },
+   "b2": {
+    "type": "noun",
+    "was": "cap",
+    "hint": "something you'd wear on your head"
+   },
+   "b3": {
+    "type": "adjective",
+    "was": "merry"
+   },
+   "b4": {
+    "type": "noun",
+    "was": "tear"
+   },
+   "b5": {
+    "type": "noun",
+    "was": "basket",
+    "hint": "something big enough to sit in"
+   },
+   "b6": {
+    "type": "place",
+    "was": "doorstep"
+   },
+   "b7": {
+    "type": "verb ending in -ing",
+    "was": "laughing"
+   }
+  }
+ },
+ {
+  "id": "the-cat-the-cock-and-the-young-mouse",
+  "title": "The Cat, the Cock, and the Young Mouse",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 359,
+  "parts": [
+   "A very young Mouse, who had never seen anything of the world, almost came to grief the very first time he ventured out. And this is the story he told his ",
+   {
+    "b": "b1"
+   },
+   " about his adventures.\n\n\"I was strolling along very peaceably when, just as I turned the ",
+   {
+    "b": "b2"
+   },
+   " into the next yard, I saw two strange ",
+   {
+    "b": "b3"
+   },
+   ". One of them had a very kind and gracious look, but the other was the most fearful ",
+   {
+    "b": "b4"
+   },
+   " you can imagine. You should have seen him.\n\n\"On top of his head and in front of his neck hung pieces of raw red ",
+   {
+    "b": "b5"
+   },
+   ". He walked about restlessly, tearing up the ground with his ",
+   {
+    "b": "b6"
+   },
+   ", and beating his arms savagely against his sides. The moment he caught sight of me he opened his pointed ",
+   {
+    "b": "b7"
+   },
+   " as if to swallow me, and then he let out a piercing ",
+   {
+    "b": "b8"
+   },
+   " that frightened me almost to death.\"\n\nCan you guess who it was that our young Mouse was trying to describe to his ",
+   {
+    "b": "b1"
+   },
+   "? It was nobody but the Barnyard Cock and the first one the little Mouse had ever seen.\n\n\"If it had not been for that terrible ",
+   {
+    "b": "b4"
+   },
+   ",\" the Mouse went on, \"I should have made the acquaintance of the pretty creature, who looked so good and gentle. He had thick, velvety ",
+   {
+    "b": "b9"
+   },
+   ", a meek face, and a look that was very modest, though his eyes were bright and shining. As he looked at me he waved his fine long ",
+   {
+    "b": "b10"
+   },
+   " and smiled.\n\n\"I am sure he was just about to speak to me when the ",
+   {
+    "b": "b4"
+   },
+   " I have told you about let out a ",
+   {
+    "b": "b11"
+   },
+   " yell, and I ran for my life.\"\n\n\"My son,\" said the ",
+   {
+    "b": "b1",
+    "cap": true
+   },
+   " Mouse, \"that gentle creature you saw was none other than the Cat. Under his kindly appearance, he bears a grudge against every one of us. The other was nothing but a bird who wouldn't harm you in the least. As for the Cat, he eats us. So be thankful, my child, that you escaped with your life, and, as long as you live, never judge people by their looks.\"\n\nDo not trust alone to outward appearances."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "noun",
+    "was": "mother"
+   },
+   "b2": {
+    "type": "noun",
+    "was": "corner"
+   },
+   "b3": {
+    "type": "plural noun",
+    "was": "creatures"
+   },
+   "b4": {
+    "type": "noun",
+    "was": "monster"
+   },
+   "b5": {
+    "type": "noun",
+    "was": "meat",
+    "hint": "something you'd find in a fridge"
+   },
+   "b6": {
+    "type": "body parts (more than one)",
+    "was": "toes"
+   },
+   "b7": {
+    "type": "body part",
+    "was": "mouth"
+   },
+   "b8": {
+    "type": "noun",
+    "was": "roar",
+    "hint": "a loud noise"
+   },
+   "b9": {
+    "type": "noun",
+    "was": "fur"
+   },
+   "b10": {
+    "type": "body part",
+    "was": "tail"
+   },
+   "b11": {
+    "type": "verb ending in -ing",
+    "was": "screaming"
+   }
+  }
+ },
+ {
+  "id": "the-miller-his-son-and-the-ass",
+  "title": "The Miller, his Son, and the Ass",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 419,
+  "parts": [
+   "One day, a long time ago, an old Miller and his Son were on their way to market with an Ass which they hoped to sell. They drove him very slowly, for they thought they would have a better chance to sell him if they kept him in good condition. As they walked along the highway some travelers ",
+   {
+    "b": "b1"
+   },
+   " loudly at them.\n\n\"What foolishness,\" cried one, \"to walk when they might as well ",
+   {
+    "b": "b2"
+   },
+   ". The most stupid of the three is not the one you would expect it to be.\"\n\nThe Miller did not like to be laughed at, so he told his son to climb up and ride.\n\nThey had gone a little farther along the road, when three ",
+   {
+    "b": "b3"
+   },
+   " passed by.\n\n\"Oho, what have we here?\" they cried. \"Respect old age, young man! Get down, and let the old man ride.\"\n\nThough the Miller was not tired, he made the boy get down and climbed up himself to ride, just to please the ",
+   {
+    "b": "b3",
+    "cap": true
+   },
+   ".\n\nAt the next turnstile they overtook some women carrying market ",
+   {
+    "b": "b4"
+   },
+   " loaded with vegetables and other things to sell.\n\n\"Look at the old fool,\" exclaimed one of them. \"Perched on the Ass, while that poor boy has to walk.\"\n\nThe Miller felt a bit ",
+   {
+    "b": "b5"
+   },
+   ", but to be agreeable he told the Boy to climb up behind him.\n\nThey had no sooner started out again than a loud shout went up from another company of people on the road.\n\n\"What a crime,\" cried one, \"to load up a poor dumb beast like that! They look more able to ",
+   {
+    "b": "b6"
+   },
+   " the poor creature, than he to carry them.\"\n\n\"They must be on their way to sell the poor thing's ",
+   {
+    "b": "b7"
+   },
+   ",\" said another.\n\nThe Miller and his Son quickly scrambled down, and a short time later, the market place was thrown into an ",
+   {
+    "b": "b8"
+   },
+   " as the two came along carrying the Donkey slung from a ",
+   {
+    "b": "b9"
+   },
+   ". A great crowd of people ran out to get a closer look at the strange sight.\n\nThe Ass did not dislike being carried, but so many people came up to point at him and laugh and shout, that he began to ",
+   {
+    "b": "b10"
+   },
+   " and bray, and then, just as they were crossing a ",
+   {
+    "b": "b11"
+   },
+   ", the ropes that held him gave way, and down he tumbled into the ",
+   {
+    "b": "b12"
+   },
+   ".\n\nThe poor Miller now set out sadly for home. By trying to please everybody, he had pleased nobody, and lost his Ass besides.\n\nIf you try to please all, you please none."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "past-tense verb",
+    "was": "laughed"
+   },
+   "b2": {
+    "type": "verb",
+    "was": "ride"
+   },
+   "b3": {
+    "type": "plural noun",
+    "was": "merchants"
+   },
+   "b4": {
+    "type": "plural noun",
+    "was": "baskets"
+   },
+   "b5": {
+    "type": "adjective",
+    "was": "vexed"
+   },
+   "b6": {
+    "type": "verb",
+    "was": "carry"
+   },
+   "b7": {
+    "type": "noun",
+    "was": "hide",
+    "hint": "something you'd find in a closet"
+   },
+   "b8": {
+    "type": "noun",
+    "was": "uproar"
+   },
+   "b9": {
+    "type": "noun",
+    "was": "pole"
+   },
+   "b10": {
+    "type": "verb",
+    "was": "kick"
+   },
+   "b11": {
+    "type": "place",
+    "was": "bridge"
+   },
+   "b12": {
+    "type": "place",
+    "was": "river"
+   }
+  }
+ },
+ {
+  "id": "grandfather-s-story",
+  "title": "Grandfather's Story",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 197,
+  "parts": [
+   "\"Come and sit by my knee, Jane, and grandfather will tell you a strange story.\n\n\"One bright Summer day, I was in a ",
+   {
+    "b": "b1"
+   },
+   " in a city, with a friend. \"We rested underneath a ",
+   {
+    "b": "b2"
+   },
+   " tree. The broad leaves were green and fresh.\n\n\"We looked up at the ripe, ",
+   {
+    "b": "b3"
+   },
+   " figs. And what do you think came down through the branches of the ",
+   {
+    "b": "b2"
+   },
+   " tree over our heads?\"\n\n\"Oh, a bird, grandfather, a bird!\" said little Jane, ",
+   {
+    "b": "b4"
+   },
+   " her hands.\n\n\"No, not a bird. It was a ",
+   {
+    "b": "b5"
+   },
+   "; a trout, my little girl.\"\n\n\"Not a ",
+   {
+    "b": "b5"
+   },
+   ", grandfather! A trout come through the branches of a tree in the city! I am sure you must be in fun.\"\n\n\"No, Jane, I tell you the truth. My friend and I were very much ",
+   {
+    "b": "b6"
+   },
+   " to see a ",
+   {
+    "b": "b5"
+   },
+   " falling from a ",
+   {
+    "b": "b2"
+   },
+   " tree.\n\n\"But we ran from under the tree, and saw a fishhawk flying, and an eagle after him.\n\n\"The hawk had caught the ",
+   {
+    "b": "b5"
+   },
+   ", and was carrying it home to his ",
+   {
+    "b": "b7"
+   },
+   ", when the eagle saw it and wanted it.\n\n\"They ",
+   {
+    "b": "b8"
+   },
+   " for it. The ",
+   {
+    "b": "b5"
+   },
+   " was dropped, and they both lost it. So much for fighting!\""
+  ],
+  "blanks": {
+   "b1": {
+    "type": "place",
+    "was": "garden"
+   },
+   "b2": {
+    "type": "noun",
+    "was": "fig",
+    "hint": "a kind of food"
+   },
+   "b3": {
+    "type": "adjective",
+    "was": "purple"
+   },
+   "b4": {
+    "type": "verb ending in -ing",
+    "was": "clapping"
+   },
+   "b5": {
+    "type": "animal",
+    "was": "fish"
+   },
+   "b6": {
+    "type": "adjective",
+    "was": "surprised"
+   },
+   "b7": {
+    "type": "noun",
+    "was": "nest"
+   },
+   "b8": {
+    "type": "past-tense verb",
+    "was": "fought"
+   }
+  }
+ },
+ {
+  "id": "the-lark-and-her-young-ones",
+  "title": "The Lark and her Young Ones",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 304,
+  "parts": [
+   "A Lark made her nest in a field of young wheat. As the days passed, the wheat stalks grew tall and the young birds, too, grew in strength. Then one day, when the ripe golden grain ",
+   {
+    "b": "b1"
+   },
+   " in the breeze, the Farmer and his son came into the field.\n\n\"This wheat is now ready for reaping,\" said the Farmer. \"We must call in our ",
+   {
+    "b": "b2"
+   },
+   " and friends to help us harvest it.\"\n\nThe young Larks in their nest close by were much ",
+   {
+    "b": "b3"
+   },
+   ", for they knew they would be in great danger if they did not leave the nest before the reapers came. When the Mother Lark returned with food for them, they told her what they had heard.\n\n\"Do not be frightened, children,\" said the Mother Lark. \"If the Farmer said he would call in his ",
+   {
+    "b": "b2"
+   },
+   " and friends to help him do his work, this wheat will not be reaped for a while yet.\"\n\nA few days later, the wheat was so ripe, that when the ",
+   {
+    "b": "b4"
+   },
+   " shook the stalks, a hail of wheat grains came ",
+   {
+    "b": "b5"
+   },
+   " down on the young Larks' heads.\n\n\"If this wheat is not harvested at once,\" said the Farmer, \"we shall lose half the ",
+   {
+    "b": "b6"
+   },
+   ". We cannot wait any longer for help from our friends. Tomorrow we must set to work, ourselves.\"\n\nWhen the young Larks told their mother what they had heard that day, she said:\n\n\"Then we must be off at once. When a man decides to do his own work and not depend on any one else, then you may be sure there will be no more delay.\"\n\nThere was much fluttering and trying out of wings that afternoon, and at ",
+   {
+    "b": "b7"
+   },
+   " next day, when the Farmer and his son cut down the grain, they found an ",
+   {
+    "b": "b8"
+   },
+   " nest.\n\nSelf-help is the best help."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "past-tense verb",
+    "was": "waved"
+   },
+   "b2": {
+    "type": "plural noun",
+    "was": "neighbors",
+    "hint": "people or creatures, more than one"
+   },
+   "b3": {
+    "type": "adjective",
+    "was": "frightened"
+   },
+   "b4": {
+    "type": "noun",
+    "was": "wind"
+   },
+   "b5": {
+    "type": "verb ending in -ing",
+    "was": "rustling"
+   },
+   "b6": {
+    "type": "noun",
+    "was": "crop",
+    "hint": "something you could grow"
+   },
+   "b7": {
+    "type": "noun",
+    "was": "sunrise"
+   },
+   "b8": {
+    "type": "adjective",
+    "was": "empty"
+   }
+  }
+ },
+ {
+  "id": "the-dog-and-his-reflection",
+  "title": "The Dog and his Reflection",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 139,
+  "parts": [
+   "A Dog, to whom the butcher had thrown a bone, was hurrying home with his prize as fast as he could go. As he crossed a narrow ",
+   {
+    "b": "b1"
+   },
+   ", he happened to look down and saw himself reflected in the quiet water as if in a ",
+   {
+    "b": "b2"
+   },
+   ". But the greedy Dog thought he saw a real Dog carrying a bone much ",
+   {
+    "b": "b3"
+   },
+   " than his own.\n\nIf he had stopped to think he would have known better. But instead of thinking, he ",
+   {
+    "b": "b4"
+   },
+   " his bone and sprang at the Dog in the river, only to find himself ",
+   {
+    "b": "b5"
+   },
+   " for dear life to reach the shore. At last he managed to scramble out, and as he stood sadly thinking about the good bone he had lost, he realized what a ",
+   {
+    "b": "b6"
+   },
+   " Dog he had been.\n\nIt is very foolish to be greedy."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "place",
+    "was": "footbridge"
+   },
+   "b2": {
+    "type": "noun",
+    "was": "mirror"
+   },
+   "b3": {
+    "type": "adjective",
+    "was": "bigger"
+   },
+   "b4": {
+    "type": "past-tense verb",
+    "was": "dropped"
+   },
+   "b5": {
+    "type": "verb ending in -ing",
+    "was": "swimming"
+   },
+   "b6": {
+    "type": "adjective",
+    "was": "stupid"
+   }
+  }
+ },
+ {
+  "id": "jenny-s-call",
+  "title": "Jenny's Call",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 373,
+  "parts": [
+   "\"It's of no use, Mrs. Templar; I have been trying the greater part of an hour to catch that rogue of a horse. She won't be caught.\"\n\nSuch was the report the hired man brought in to Mrs. Templar one pleasant May morning, when she had been planning a ride.\n\n\"I suppose it can not be helped, but I wanted her very much,\" she said, as she turned away.\n\n\"What was it you wanted, mother?\" asked Jenny Templar, a bright, brown-haired, brown-eyed girl of twelve, who had just come into the room.\n\n\"Fanny,\" said the mother. \"It is such a beautiful morning, I meant to drive down to the village, get some ",
+   {
+    "b": "b1"
+   },
+   ", then call for your Aunt Ann, have a nice ride up the river road, and bring her home to ",
+   {
+    "b": "b2"
+   },
+   ".\n\n\"But father is away for all day, and the men have been trying nearly an hour to catch Fanny; one of the men says she can't be caught.\"\n\n\"Maybe she can't by him,\" said Jenny, with a merry ",
+   {
+    "b": "b3"
+   },
+   ". \"But, get ready, mother; you shall go if you like. I'll catch Fanny, and ",
+   {
+    "b": "b4"
+   },
+   " her, too.\"\n\n\"Why, my child, they say she ",
+   {
+    "b": "b5"
+   },
+   " the ditch three or four times, and acted like a wild creature. You'll only be late at school, and tire yourself for nothing.\"\n\n\"It won't take me long, mother. Fanny will come to me,\" said Jenny, cheerily. She put on her wide straw ",
+   {
+    "b": "b6"
+   },
+   ", and was off in a moment, down the hill, to the field where the horse was ",
+   {
+    "b": "b7"
+   },
+   ".\n\nThe moment Fanny heard the rustle of Jenny's dress, she pricked up her ears, ",
+   {
+    "b": "b8"
+   },
+   ", and, with head erect, seemed ready to bound away again.\n\n\"Fanny! O Fanny!\" called Jenny, and the beautiful creature turned her head. That gentle tone she well knew, and, glad to see her friend, she came directly to the fence, and rubbed her head on the girl's ",
+   {
+    "b": "b9"
+   },
+   ". As soon as the gate was opened, she followed Jenny to the ",
+   {
+    "b": "b10"
+   },
+   ".\n\nThe men had treated her roughly, and she remembered it. But she knew and loved the voice that was always kind, and the hand that often fed and caressed her. She gave love for love, and willing service for kindness."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "plural noun",
+    "was": "groceries",
+    "hint": "things you'd find in your kitchen"
+   },
+   "b2": {
+    "type": "noun",
+    "was": "dinner"
+   },
+   "b3": {
+    "type": "noun",
+    "was": "laugh"
+   },
+   "b4": {
+    "type": "verb",
+    "was": "harness"
+   },
+   "b5": {
+    "type": "past-tense verb",
+    "was": "jumped"
+   },
+   "b6": {
+    "type": "noun",
+    "was": "hat"
+   },
+   "b7": {
+    "type": "verb ending in -ing",
+    "was": "grazing"
+   },
+   "b8": {
+    "type": "past-tense verb",
+    "was": "snorted"
+   },
+   "b9": {
+    "type": "body part",
+    "was": "shoulder"
+   },
+   "b10": {
+    "type": "place",
+    "was": "barn"
+   }
+  }
+ },
+ {
+  "id": "the-ass-in-the-lion-s-skin",
+  "title": "The Ass in the Lion's Skin",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 147,
+  "parts": [
+   "An Ass found a Lion's skin left in the forest by a hunter. He ",
+   {
+    "b": "b1"
+   },
+   " himself in it, and amused himself by hiding in a ",
+   {
+    "b": "b2"
+   },
+   " and rushing out suddenly at the animals who passed that way. All took to their ",
+   {
+    "b": "b3"
+   },
+   " the moment they saw him.\n\nThe Ass was so pleased to see the animals ",
+   {
+    "b": "b4"
+   },
+   " away from him, just as if he were King Lion himself, that he could not keep from expressing his delight by a loud, harsh ",
+   {
+    "b": "b5"
+   },
+   ". A Fox, who ran with the rest, stopped short as soon as he heard the voice. Approaching the Ass, he said with a laugh:\n\n\"If you had kept your ",
+   {
+    "b": "b6"
+   },
+   " shut you might have frightened me, too. But you gave yourself away with that silly ",
+   {
+    "b": "b5"
+   },
+   ".\"\n\nA fool may deceive by his dress and appearance, but his words will soon show what he really is."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "past-tense verb",
+    "was": "dressed"
+   },
+   "b2": {
+    "type": "place",
+    "was": "thicket"
+   },
+   "b3": {
+    "type": "body parts (more than one)",
+    "was": "heels"
+   },
+   "b4": {
+    "type": "verb ending in -ing",
+    "was": "running"
+   },
+   "b5": {
+    "type": "noun",
+    "was": "bray",
+    "hint": "a noise"
+   },
+   "b6": {
+    "type": "body part",
+    "was": "mouth"
+   }
+  }
+ },
+ {
+  "id": "the-man-and-the-satyr",
+  "title": "The Man and the Satyr",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 175,
+  "parts": [
+   "A long time ago a Man met a Satyr in the forest and succeeded in making friends with him. The two soon became the best of comrades, living together in the Man's ",
+   {
+    "b": "b1"
+   },
+   ". But one cold winter evening, as they were walking homeward, the Satyr saw the Man blow on his ",
+   {
+    "b": "b2"
+   },
+   ".\n\n\"Why do you do that?\" asked the Satyr.\n\n\"To warm my hands,\" the Man replied.\n\nWhen they reached home the Man prepared two bowls of ",
+   {
+    "b": "b3"
+   },
+   ". These he placed steaming hot on the table, and the comrades sat down very ",
+   {
+    "b": "b4"
+   },
+   " to enjoy the meal. But much to the Satyr's surprise, the Man began to blow into his bowl of ",
+   {
+    "b": "b3"
+   },
+   ".\n\n\"Why do you do that?\" he asked.\n\n\"To cool my ",
+   {
+    "b": "b3"
+   },
+   ",\" replied the Man.\n\nThe Satyr ",
+   {
+    "b": "b5"
+   },
+   " hurriedly to his feet and made for the ",
+   {
+    "b": "b6"
+   },
+   ".\n\n\"Goodby,\" he said, \"I've seen enough. A fellow that blows hot and cold in the same breath cannot be friends with me!\"\n\nThe man who talks for both sides is not to be trusted by either."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "place",
+    "was": "hut"
+   },
+   "b2": {
+    "type": "body parts (more than one)",
+    "was": "fingers"
+   },
+   "b3": {
+    "type": "noun",
+    "was": "porridge",
+    "hint": "a food you'd eat from a bowl"
+   },
+   "b4": {
+    "type": "adverb",
+    "was": "cheerfully"
+   },
+   "b5": {
+    "type": "past-tense verb",
+    "was": "sprang"
+   },
+   "b6": {
+    "type": "noun",
+    "was": "door"
+   }
+  }
+ },
+ {
+  "id": "the-quarrel",
+  "title": "The Quarrel",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 177,
+  "parts": [
+   "Under a great tree in the woods, two boys saw a fine, large nut, and both ran to get it.\n\nJames got to it first, and ",
+   {
+    "b": "b1"
+   },
+   " it up.\n\n\"It is mine,\" said John, \"for I was the first to see it.\"\n\n\"No, it is mine\" said James, \"for I was the first to pick it up.\"\n\nThus, they at once began to ",
+   {
+    "b": "b2"
+   },
+   " about the nut.\n\nAs they could not agree whose it should be, they called an older boy, and asked him.\n\nThe older boy said, \"I will ",
+   {
+    "b": "b3"
+   },
+   " this quarrel.\"\n\nHe took the nut, and broke the ",
+   {
+    "b": "b4"
+   },
+   ". He then took out the kernel, and divided the ",
+   {
+    "b": "b4"
+   },
+   " into two parts, as nearly equal as he could.\n\n\"This ",
+   {
+    "b": "b5"
+   },
+   " of the ",
+   {
+    "b": "b4"
+   },
+   ",\" said he, \"belongs to the boy who first saw the nut.\n\n\"And this ",
+   {
+    "b": "b5"
+   },
+   " belongs to the boy who picked it up.\n\n\"The kernel of the nut, I shall keep as my ",
+   {
+    "b": "b6"
+   },
+   " for settling the quarrel.\n\n\"This is the way,\" said he, laughing, \"in which quarrels are very apt to end.\""
+  ],
+  "blanks": {
+   "b1": {
+    "type": "past-tense verb",
+    "was": "picked"
+   },
+   "b2": {
+    "type": "verb",
+    "was": "quarrel"
+   },
+   "b3": {
+    "type": "verb",
+    "was": "settle"
+   },
+   "b4": {
+    "type": "noun",
+    "was": "shell"
+   },
+   "b5": {
+    "type": "noun",
+    "was": "half"
+   },
+   "b6": {
+    "type": "noun",
+    "was": "pay"
+   }
+  }
+ },
+ {
+  "id": "the-monkey-and-the-cat",
+  "title": "The Monkey and the Cat",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 230,
+  "parts": [
+   "Once upon a time a Cat and a Monkey lived as pets in the same house. They were great friends and were constantly in all sorts of ",
+   {
+    "b": "b1"
+   },
+   " together. What they seemed to think of more than anything else was to get something to eat, and it did not matter much to them how they got it.\n\nOne day they were sitting by the fire, watching some ",
+   {
+    "b": "b2"
+   },
+   " roasting on the hearth. How to get them was the question.\n\n\"I would gladly get them,\" said the ",
+   {
+    "b": "b3"
+   },
+   " Monkey, \"but you are much more skillful at such things than I am. Pull them out and I'll divide them between us.\"\n\nPussy stretched out her ",
+   {
+    "b": "b4"
+   },
+   " very carefully, pushed aside some of the cinders, and drew back her ",
+   {
+    "b": "b4"
+   },
+   " very quickly. Then she tried it again, this time pulling a chestnut half out of the fire. A third time and she drew out the chestnut. This performance she went through several times, each time singeing her ",
+   {
+    "b": "b4"
+   },
+   " severely. As fast as she pulled the ",
+   {
+    "b": "b2"
+   },
+   " out of the fire, the Monkey ate them up.\n\nNow the master came in, and away ",
+   {
+    "b": "b5"
+   },
+   " the rascals, Mistress Cat with a burnt ",
+   {
+    "b": "b4"
+   },
+   " and no ",
+   {
+    "b": "b2"
+   },
+   ". From that time on, they say, she contented herself with ",
+   {
+    "b": "b6"
+   },
+   " and rats and had little to do with Sir Monkey.\n\nThe flatterer seeks some benefit at your expense."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "noun",
+    "was": "mischief"
+   },
+   "b2": {
+    "type": "plural noun",
+    "was": "chestnuts",
+    "hint": "things you'd eat"
+   },
+   "b3": {
+    "type": "adjective",
+    "was": "cunning"
+   },
+   "b4": {
+    "type": "body part",
+    "was": "paw"
+   },
+   "b5": {
+    "type": "past-tense verb",
+    "was": "scampered"
+   },
+   "b6": {
+    "type": "animals (more than one)",
+    "was": "mice"
+   }
+  }
+ },
+ {
+  "id": "the-ass-and-the-load-of-salt",
+  "title": "The Ass and the Load of Salt",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 185,
+  "parts": [
+   "A Merchant, driving his Ass homeward from the seashore with a heavy load of salt, came to a river crossed by a shallow ford. They had crossed this river many times before without accident, but this time the Ass ",
+   {
+    "b": "b1"
+   },
+   " and fell when halfway over. And when the Merchant at last got him to his feet, much of the salt had ",
+   {
+    "b": "b2"
+   },
+   " away. Delighted to find how much lighter his ",
+   {
+    "b": "b3"
+   },
+   " had become, the Ass finished the journey very gayly.\n\nNext day the Merchant went for another load of salt. On the way home the Ass, remembering what had happened at the ford, purposely let himself fall into the water, and again got rid of most of his ",
+   {
+    "b": "b3"
+   },
+   ".\n\nThe ",
+   {
+    "b": "b4"
+   },
+   " Merchant immediately turned about and drove the Ass back to the seashore, where he loaded him with two great baskets of ",
+   {
+    "b": "b5"
+   },
+   ". At the ford the Ass again tumbled over; but when he had scrambled to his feet, it was a very disconsolate Ass that dragged himself homeward under a load ",
+   {
+    "b": "b6"
+   },
+   " times heavier than before.\n\nThe same measures will not suit all circumstances."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "past-tense verb",
+    "was": "slipped"
+   },
+   "b2": {
+    "type": "past-tense verb",
+    "was": "melted"
+   },
+   "b3": {
+    "type": "noun",
+    "was": "burden",
+    "hint": "something heavy"
+   },
+   "b4": {
+    "type": "adjective",
+    "was": "angry"
+   },
+   "b5": {
+    "type": "plural noun",
+    "was": "sponges",
+    "hint": "things you'd find in a bathroom"
+   },
+   "b6": {
+    "type": "number",
+    "was": "ten"
+   }
+  }
+ },
+ {
+  "id": "the-owl",
+  "title": "The Owl",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 369,
+  "parts": [
+   "\"Where did you get that owl, Harry?\"\n\n\"Fred and I found him in the old, hollow oak.\"\n\n\"How did you know he was there?\"\n\n\"I'll tell you. Fred and I were playing 'hide and seek' round the old ",
+   {
+    "b": "b1"
+   },
+   ", one night just at dusk.\n\n\"I was just creeping round the corner, when I heard a loud ",
+   {
+    "b": "b2"
+   },
+   ", and a big bird flew up with something in his ",
+   {
+    "b": "b3"
+   },
+   ".\n\n\"I called Fred, and we watched him as he flew to the woods. Fred thought the bird was an owl, and that he had a nest in the old oak.\n\n\"The next day we went to look for him, and, sure enough, he was there.\"\n\n\"But how did you catch him? I should think he could fight like a good fellow with that sharp bill.\"\n\n\"He can when he is wide awake; but owls can't see very well in the daytime, and he was taking a ",
+   {
+    "b": "b4"
+   },
+   ".\n\n\"He opened his great eyes, and ruffled up his feathers, and said, \"Whoo! Whoo!' 'Never mind who,' Fred said, and slipped him into a ",
+   {
+    "b": "b5"
+   },
+   ".\"\n\n\"What are you going to do with him, Harry?\"\n\n\"Let him go. He doesn't like this cage half so well as his old oak tree. A young owl can be tamed easily, but this one is too old to tame.\"\n\n\"But won't he catch all your ducklings and little ",
+   {
+    "b": "b6"
+   },
+   "?\"\n\n\"No, not while there are any rats or ",
+   {
+    "b": "b7"
+   },
+   " around. Father says an owl is a good mouser, and can catch more ",
+   {
+    "b": "b7"
+   },
+   " than half a dozen ",
+   {
+    "b": "b8"
+   },
+   ".\"\n\n\"I'm glad I had a look at him before you let him go. What ",
+   {
+    "b": "b9"
+   },
+   " feathers he has!\"\n\n\"Yes, he can fly so softly that you can scarcely hear him, and for this reason he can easily surprise and capture his prey.\"\n\n\"How comical he looks, winking his big eyes slowly, and ",
+   {
+    "b": "b10"
+   },
+   " his head from side to side!\"\n\n\"Yes; he is watching your dog. Be still. Bounce!\n\n\"We have just found out a funny thing about his way of eating. He breaks the ",
+   {
+    "b": "b11"
+   },
+   " of a mouse, and then swallows it whole. After an hour or two, he throws up the ",
+   {
+    "b": "b11"
+   },
+   " and fur rolled up in a little ball.\""
+  ],
+  "blanks": {
+   "b1": {
+    "type": "place",
+    "was": "barn"
+   },
+   "b2": {
+    "type": "noun",
+    "was": "squeak",
+    "hint": "a small noise"
+   },
+   "b3": {
+    "type": "body parts (more than one)",
+    "was": "claws"
+   },
+   "b4": {
+    "type": "noun",
+    "was": "nap"
+   },
+   "b5": {
+    "type": "noun",
+    "was": "bag"
+   },
+   "b6": {
+    "type": "animals (more than one)",
+    "was": "chickens"
+   },
+   "b7": {
+    "type": "animals (more than one)",
+    "was": "mice"
+   },
+   "b8": {
+    "type": "animals (more than one)",
+    "was": "cats"
+   },
+   "b9": {
+    "type": "adjective",
+    "was": "soft"
+   },
+   "b10": {
+    "type": "verb ending in -ing",
+    "was": "turning"
+   },
+   "b11": {
+    "type": "plural noun",
+    "was": "bones"
+   }
+  }
+ },
+ {
+  "id": "the-bundle-of-sticks",
+  "title": "The Bundle of Sticks",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 194,
+  "parts": [
+   "A certain Father had a family of Sons, who were forever quarreling among themselves. No ",
+   {
+    "b": "b1"
+   },
+   " he could say did the least good, so he cast about in his mind for some very striking example that should make them see that discord would lead them to misfortune.\n\nOne day when the quarreling had been much more violent than usual and each of the Sons was ",
+   {
+    "b": "b2"
+   },
+   " in a surly manner, he asked one of them to bring him a bundle of ",
+   {
+    "b": "b3"
+   },
+   ". Then handing the bundle to each of his Sons in turn he told them to try to ",
+   {
+    "b": "b4"
+   },
+   " it. But although each one tried his best, none was able to do so.\n\nThe Father then untied the bundle and gave the ",
+   {
+    "b": "b3"
+   },
+   " to his Sons to break one by one. This they did very ",
+   {
+    "b": "b5"
+   },
+   ".\n\n\"My Sons,\" said the Father, \"do you not see how certain it is that if you agree with each other and help each other, it will be impossible for your ",
+   {
+    "b": "b6"
+   },
+   " to injure you? But if you are divided among yourselves, you will be no ",
+   {
+    "b": "b7"
+   },
+   " than a single stick in that bundle.\"\n\nIn unity is strength."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "plural noun",
+    "was": "words"
+   },
+   "b2": {
+    "type": "verb ending in -ing",
+    "was": "moping"
+   },
+   "b3": {
+    "type": "plural noun",
+    "was": "sticks",
+    "hint": "long, skinny things"
+   },
+   "b4": {
+    "type": "verb",
+    "was": "break"
+   },
+   "b5": {
+    "type": "adverb",
+    "was": "easily"
+   },
+   "b6": {
+    "type": "plural noun",
+    "was": "enemies"
+   },
+   "b7": {
+    "type": "adjective",
+    "was": "stronger"
+   }
+  }
+ },
+ {
+  "id": "hercules-and-the-wagoner",
+  "title": "Hercules and the Wagoner",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 190,
+  "parts": [
+   "A Farmer was driving his wagon along a miry country road after a heavy rain. The horses could hardly drag the load through the deep ",
+   {
+    "b": "b1"
+   },
+   ", and at last came to a standstill when one of the ",
+   {
+    "b": "b2"
+   },
+   " sank to the hub in a rut.\n\nThe farmer ",
+   {
+    "b": "b3"
+   },
+   " down from his seat and stood beside the wagon looking at it but without making the least effort to get it out of the rut. All he did was to ",
+   {
+    "b": "b4"
+   },
+   " his bad luck and call loudly on Hercules to come to his aid. Then, it is said, Hercules really did appear, saying:\n\n\"Put your ",
+   {
+    "b": "b5"
+   },
+   " to the wheel, man, and urge on your horses. Do you think you can move the wagon by simply looking at it and ",
+   {
+    "b": "b6"
+   },
+   " about it? Hercules will not help unless you make some effort to help yourself.\"\n\nAnd when the farmer put his ",
+   {
+    "b": "b5"
+   },
+   " to the wheel and urged on the horses, the wagon moved very readily, and soon the Farmer was riding along in great content and with a good lesson learned.\n\nSelf help is the best help.\n\nHeaven helps those who help themselves."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "noun",
+    "was": "mud",
+    "hint": "something gooey"
+   },
+   "b2": {
+    "type": "plural noun",
+    "was": "wheels"
+   },
+   "b3": {
+    "type": "past-tense verb",
+    "was": "climbed"
+   },
+   "b4": {
+    "type": "verb",
+    "was": "curse"
+   },
+   "b5": {
+    "type": "body part",
+    "was": "shoulder"
+   },
+   "b6": {
+    "type": "verb ending in -ing",
+    "was": "whining"
+   }
+  }
+ },
+ {
+  "id": "mary-s-story",
+  "title": "Mary's Story",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 172,
+  "parts": [
+   "Father, and Charles, and Lucy, and I went to the beach yesterday. We took our dinner, and stayed all day.\n\nFather and Charles went out a little way from the shore in a ",
+   {
+    "b": "b1"
+   },
+   ", and fished, while Lucy and I gathered sea mosses.\n\nWe took off our ",
+   {
+    "b": "b2"
+   },
+   " and stockings, and waded into the shallow water. We had a ",
+   {
+    "b": "b3"
+   },
+   " to put our seaweeds in.\n\nWe found such beautiful ones. Some were ",
+   {
+    "b": "b4"
+   },
+   ", some pink, and some brown. When they were spread out in the water, the purple ones looked like plumes, and the brown ones like little trees.\n\nSuch a funny thing happened to Lucy. She ",
+   {
+    "b": "b5"
+   },
+   " on a stone, and down she went into the water. How we both laughed! But the wind and sun soon dried Lucy's ",
+   {
+    "b": "b6"
+   },
+   ".\n\nThen father came and took us in the ",
+   {
+    "b": "b1"
+   },
+   " for a row. After that we had a picnic dinner in the woods.\n\nThen father spread his coat on the grass, and took a nap while we children played on the beach."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "noun",
+    "was": "boat"
+   },
+   "b2": {
+    "type": "plural noun",
+    "was": "shoes"
+   },
+   "b3": {
+    "type": "noun",
+    "was": "pail",
+    "hint": "something that can hold things"
+   },
+   "b4": {
+    "type": "adjective",
+    "was": "purple"
+   },
+   "b5": {
+    "type": "past-tense verb",
+    "was": "slipped"
+   },
+   "b6": {
+    "type": "noun",
+    "was": "dress"
+   }
+  }
+ },
+ {
+  "id": "the-wolf-the-kid-and-the-goat",
+  "title": "The Wolf, the Kid, and the Goat",
+  "author": "Aesop",
+  "year": 1919,
+  "source": "The Aesop for Children",
+  "words": 198,
+  "parts": [
+   "Mother Goat was going to market one morning to get provisions for her household, which consisted of but one little Kid and herself.\n\n\"Take good care of the ",
+   {
+    "b": "b1"
+   },
+   ", my son,\" she said to the Kid, as she carefully latched the ",
+   {
+    "b": "b2"
+   },
+   ". \"Do not let anyone in, unless he gives you this ",
+   {
+    "b": "b3"
+   },
+   ": 'Down with the Wolf and all his race!'\"\n\nStrangely enough, a Wolf was ",
+   {
+    "b": "b4"
+   },
+   " near and heard what the Goat had said. So, as soon as Mother Goat was out of sight, up he trotted to the ",
+   {
+    "b": "b2"
+   },
+   " and ",
+   {
+    "b": "b5"
+   },
+   ".\n\n\"Down with the Wolf and all his race,\" said the Wolf softly.\n\nIt was the right ",
+   {
+    "b": "b3"
+   },
+   ", but when the Kid peeped through a ",
+   {
+    "b": "b6"
+   },
+   " in the ",
+   {
+    "b": "b2"
+   },
+   " and saw the shadowy figure outside, he did not feel at all easy.\n\n\"Show me a white ",
+   {
+    "b": "b7"
+   },
+   ",\" he said, \"or I won't let you in.\"\n\nA white ",
+   {
+    "b": "b7"
+   },
+   ", of course, is a feature few Wolves can show, and so Master Wolf had to go away as hungry as he had come.\n\n\"You can never be too sure,\" said the Kid, when he saw the Wolf making off to the woods.\n\nTwo sureties are better than one."
+  ],
+  "blanks": {
+   "b1": {
+    "type": "noun",
+    "was": "house"
+   },
+   "b2": {
+    "type": "noun",
+    "was": "door"
+   },
+   "b3": {
+    "type": "noun",
+    "was": "password",
+    "hint": "a word you might yell"
+   },
+   "b4": {
+    "type": "verb ending in -ing",
+    "was": "lurking"
+   },
+   "b5": {
+    "type": "past-tense verb",
+    "was": "knocked"
+   },
+   "b6": {
+    "type": "noun",
+    "was": "crack"
+   },
+   "b7": {
+    "type": "body part",
+    "was": "paw"
+   }
+  }
+ },
+ {
+  "id": "a-snowstorm",
+  "title": "A Snowstorm",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 223,
+  "parts": [
+   "Last night, the cold north wind blew great snow clouds over the sky. Not a star, not a bit of blue sky could be seen.\n\nSoon the tiny ",
+   {
+    "b": "b1"
+   },
+   " floated softly down, like flocks of little white ",
+   {
+    "b": "b2"
+   },
+   ". Faster and faster they came, till they filled the air. They made no noise, but they were busy all night long.\n\nThey covered all the ground with a soft, white ",
+   {
+    "b": "b3"
+   },
+   ". They hung beautiful plumes on the tall, green firs. The little bushes, they put to sleep in warm ",
+   {
+    "b": "b4"
+   },
+   " and caps.\n\nThey hid the paths so that the boys might have the fun of digging new ones. They turned the old picket fence into a row of ",
+   {
+    "b": "b5"
+   },
+   ", and the gate posts into captains, with tall white hats on.\n\nThe old corn ",
+   {
+    "b": "b6"
+   },
+   " that was left out by the barn, upside down, they made into a cunning little snow house with a round ",
+   {
+    "b": "b7"
+   },
+   ".\n\nWhen the busy little ",
+   {
+    "b": "b1"
+   },
+   " had done their work, the sun came up to see what they had been about.\n\nHe must have been pleased with what he saw, for he smiled such a bright, sweet ",
+   {
+    "b": "b8"
+   },
+   ", that the whole white world sparkled as if it were made of little stars.\n\nWho would have thought that the black clouds could hide the little fairies that made the earth so beautiful!"
+  ],
+  "blanks": {
+   "b1": {
+    "type": "plural noun",
+    "was": "flakes"
+   },
+   "b2": {
+    "type": "animals (more than one)",
+    "was": "birds"
+   },
+   "b3": {
+    "type": "noun",
+    "was": "carpet"
+   },
+   "b4": {
+    "type": "plural noun",
+    "was": "nightgowns"
+   },
+   "b5": {
+    "type": "plural noun",
+    "was": "soldiers"
+   },
+   "b6": {
+    "type": "noun",
+    "was": "basket"
+   },
+   "b7": {
+    "type": "noun",
+    "was": "roof"
+   },
+   "b8": {
+    "type": "noun",
+    "was": "smile"
+   }
+  }
+ },
+ {
+  "id": "alice-s-supper",
+  "title": "Alice's Supper",
+  "author": "McGuffey's Second Reader",
+  "year": 1879,
+  "source": "McGuffey's Second Eclectic Reader, Revised Edition",
+  "words": 199,
+  "parts": [
+   "Far down in the valley the wheat grows deep, And the reapers are making the cradles sweep; And this is the song that I hear them sing, While cheery and loud their voices ring: \"'Tis the finest wheat that ever did grow! And it is for Alice's supper--ho! ho!\"\n\nFar down by the river the old ",
+   {
+    "b": "b1"
+   },
+   " stands, And the miller is rubbing his dusty hands; And these are the words of the miller's lay, As he watches the millstones grinding away: \"'Tis the finest ",
+   {
+    "b": "b2"
+   },
+   " that money can buy, And it is for Alice's supper--hi! hi!\"\n\nDownstairs in the ",
+   {
+    "b": "b3"
+   },
+   " the fire doth glow, And cook is a-kneading the soft, white ",
+   {
+    "b": "b4"
+   },
+   "; And this is the song she is singing to-day, As ",
+   {
+    "b": "b5"
+   },
+   " and busy she's working away: \"'Tis the finest ",
+   {
+    "b": "b4"
+   },
+   ", whether near or afar, And it is for Alice's supper--ha! ha!\"\n\nTo the ",
+   {
+    "b": "b6"
+   },
+   " now comes mother, at last, And what in her hand is she bringing so fast? 'Tis a plateful of something, all yellow and white, And she sings as she comes, with her smile so bright: \"'Tis the best bread and butter I ever did see, And it is for Alice's supper--he! he!\""
+  ],
+  "blanks": {
+   "b1": {
+    "type": "noun",
+    "was": "mill"
+   },
+   "b2": {
+    "type": "noun",
+    "was": "flour"
+   },
+   "b3": {
+    "type": "place",
+    "was": "kitchen"
+   },
+   "b4": {
+    "type": "noun",
+    "was": "dough",
+    "hint": "something squishy"
+   },
+   "b5": {
+    "type": "adjective",
+    "was": "merry"
+   },
+   "b6": {
+    "type": "place",
+    "was": "nursery"
+   }
+  }
  }
 ];
