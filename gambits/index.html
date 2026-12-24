@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Gambits and checkmates — Wroot Labs Games</title>
+<meta name="description" content="Chess for people who like tricks. Spring thirteen famous gambits, learn to beat them, and practise checkmates and free pieces. No clock, no account.">
+<link rel="canonical" href="https://games.wrootlabs.com/gambits">
+<meta property="og:title" content="Gambits and checkmates">
+<meta property="og:description" content="The Alien, the Stafford, the Bongcloud and friends. Spring them, beat them, or play them out. Free in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://games.wrootlabs.com/gambits">
+<meta property="og:image" content="https://games.wrootlabs.com/gambits/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="/favicon.svg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--band:light-dark(#3a2170,#1d1038);--on:#f7f2ff;--dim:#cfc0f0;--line:#ffffff33;--bg:light-dark(#fff,#120b22);--ink:light-dark(#241645,#efe9fb);--soft:light-dark(#62547f,#b0a3cc);--rule:light-dark(#ddd4ee,#352755);--field:light-dark(#f3eefb,#1c1232);--sun:#ffd23f;--sunink:#2b2000;--hot:#ff6f59}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:0;background:none;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.band{padding-inline:max(16px,calc((100% - 1120px)/2))}
+.seg{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{flex:1;padding:0 6px;font-weight:700;font-size:15px}.seg button+button{border-left:1px solid var(--line)}
+.seg [aria-pressed=true]{background:var(--on);color:#3a2170}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<style>
+.top{background:var(--band);color:var(--on);padding-block:12px 24px}
+#rooms{margin-bottom:14px}#rooms button{font-size:clamp(13px,3.7vw,16px)}
+.by{display:flex;align-items:center;min-height:44px;margin:-10px 0 0;font-size:15px;color:var(--dim)}.by a{color:var(--on);padding-block:10px;margin-right:.4em}
+.play{display:grid;gap:12px}
+.head h1{font-size:clamp(27px,7vw,40px)}#sub{color:var(--dim);font-size:15px;margin-top:3px;min-height:1.5em}
+.boardbox{position:relative;width:100%;max-width:min(100%,calc(100vh - 210px),620px);min-width:min(100%,300px);margin-inline:auto;aspect-ratio:1}
+#board{position:absolute;inset:0;touch-action:none;user-select:none;-webkit-user-select:none;border-radius:8px;overflow:hidden;box-shadow:0 0 0 6px #0000003d}
+#squares{position:absolute;inset:0;display:grid;grid-template:repeat(8,1fr)/repeat(8,1fr)}
+#squares button{position:relative;min-height:0;padding:0;background:#f3edff;border-radius:0;outline-offset:-3px}
+#squares .d{background:#9a7fdc}
+#squares .last{background:#fbe795}#squares .d.last{background:#d9c25a}
+#squares .sel{background:var(--sun)!important}#squares .bad{background:var(--hot)!important}
+#squares .look{box-shadow:inset 0 0 0 5px var(--sun)}
+#squares .dot::after{content:"";position:absolute;inset:36%;border-radius:50%;background:#24164570}
+#squares .cap::after{inset:6%;background:none;border:4px solid #24164570}
+#squares i{position:absolute;font:700 11px/1 Nunito,sans-serif;color:#5b429b;pointer-events:none}#squares .d i{color:#f3edff}
+#squares .f{right:3px;bottom:3px}#squares .r{left:3px;top:3px}
+.pc{position:absolute;left:0;top:0;width:12.5%;height:12.5%;pointer-events:none;transition:transform .22s ease-out;will-change:transform}
+.pc svg{width:100%;height:100%;display:block;transition:transform .7s cubic-bezier(.5,0,.8,.5);transform-origin:50% 52%}
+.pc.drag{transition:none;z-index:3}.pc.fell svg{transform:rotate(90deg)}
+#arrow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:.9}
+#say{min-height:4.2em;font-size:17px;font-weight:700;line-height:1.4;display:flex;align-items:center}
+#say.no{color:#ffc0b5}#say.yes{color:var(--sun)}
+.acts{display:flex;gap:8px;flex-wrap:wrap}.acts button{flex:1 1 90px;border:1px solid var(--line);border-radius:12px;font-weight:700;padding:0 10px}
+.acts .go{background:var(--sun);color:var(--sunink);border-color:var(--sun)}
+.side{display:grid;gap:14px;align-content:start}
+#dots{display:flex;gap:6px;align-items:center;font-size:15px;color:var(--dim)}#dots i{flex:1;height:12px;border-radius:6px;background:#ffffff26;max-width:44px}
+#dots .y{background:var(--sun)}#dots .n{background:var(--hot)}#dots .c{box-shadow:0 0 0 2px #fff}
+.meter{font-size:15px;color:var(--dim)}.meter div{position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--hot),#f3edff 72%,var(--sun));margin:12px 0 6px}
+.meter b{position:absolute;top:-5px;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:#fff;border:5px solid #24164b}
+.meter p{margin:0;display:flex;justify-content:space-between}
+@media(min-width:860px){.play{grid-template-columns:minmax(0,1.2fr) minmax(320px,1fr);column-gap:36px;align-items:start}.main{display:grid;gap:14px}.boardbox{margin-inline:0;max-width:min(100%,calc(100vh - 200px))}.top{padding-block:22px 34px}#rooms{max-width:620px}}
+@media(max-width:859px){.main{display:contents}}
+</style>
+<section class="top band">
+ <div class="by"><a href="/">Wroot Labs Games</a>· Gambits and checkmates</div>
+ <div class="seg" id="rooms" role="group" aria-label="Rooms"><button data-v="gambits">Gambits</button><button data-v="mate1">Mate in 1</button><button data-v="free">Free piece</button><button data-v="mate2">Mate in 2</button></div>
+ <div class="play">
+  <div class="main"><div class="head"><h1 id="name">Alien Gambit</h1><div id="sub"></div></div>
+   <div class="boardbox"><div id="board"><div id="squares"></div><div id="pieces"></div><svg id="arrow" viewBox="0 0 8 8" aria-hidden="true"></svg></div></div></div>
+  <div class="side">
+   <div id="say" role="status" aria-live="polite">Setting up the board…</div>
+   <div class="acts" id="acts"></div>
+   <div id="dots" hidden></div>
+   <div class="seg" id="mode" role="group" aria-label="What to do"></div>
+   <div class="seg" id="opt" role="group" aria-label="Options"></div>
+   <div class="meter" id="meter"><div><b></b></div><p><span>Terrible</span><span id="verdict"></span><span>Good</span></p></div>
+  </div>
+ </div>
+</section>
+<style>
+.pick{padding-block:28px 34px}.pick h2,.who h2{font-size:27px;margin-bottom:4px}.pick>p,.who p{margin:0 0 12px;color:var(--soft);max-width:66ch}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));column-gap:32px}
+#cards button{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;text-align:left;padding:12px 0;border-bottom:1px solid var(--rule)}
+#cards b{font-weight:800;font-size:18px}#cards span{color:var(--soft);font-size:15px;line-height:1.35;grid-column:1}#cards em{font-style:normal;font-size:14px;font-weight:700;grid-column:2;grid-row:1/3;padding:4px 10px;border-radius:9px;border:1px solid var(--rule)}
+#cards .got{background:var(--sun);border-color:var(--sun);color:var(--sunink)}#cards .on b{color:light-dark(#6a35d1,#c3a6ff)}
+.who{background:var(--field);padding-block:28px 40px}
+#players{display:grid;gap:8px;max-width:640px}
+#players button{display:grid;grid-template-columns:1fr repeat(3,auto);gap:14px;align-items:center;text-align:left;padding:10px 14px;border-radius:12px;background:var(--bg);border:2px solid var(--rule)}
+#players [aria-pressed=true]{border-color:#8a5cf0}#players b{font-weight:800;overflow-wrap:anywhere}#players span{font-size:14px;color:var(--soft);text-align:center;line-height:1.2}#players strong{display:block;font-size:18px;color:var(--ink)}
+#add{display:flex;gap:8px;margin-top:12px;max-width:420px}#newname{flex:1;min-height:44px;border:1px solid var(--rule);background:var(--bg);border-radius:12px;padding:0 14px;font-size:16px}
+#add button{background:#6a35d1;color:#fff;border-radius:12px;font-weight:700;padding:0 18px}
+.foot{font-size:14px;margin-top:26px!important}
+</style>
+<section class="pick band" id="pick"><h2>Pick a gambit</h2><p>The slider under each board shows what a strong computer thinks of it. Most are bad. That is why they are funny when they work.</p><div id="cards"></div></section>
+<section class="who band"><h2>Who’s playing?</h2><p>Everyone gets their own score on this device. There’s no clock anywhere.</p><div id="players"></div>
+ <form id="add"><input id="newname" maxlength="16" placeholder="Add a player" aria-label="New player’s name" autocomplete="off"><button>Add</button></form>
+ <p class="foot">Puzzles come from real games in the Lichess puzzle database (CC0). Gambit lines were checked with Stockfish 17. Piece drawings by Colin M. L. Burnett, used under the BSD licence. <a href="/gambits/LICENSES.txt">Licences</a>. For proper openings, try the <a href="/openings">opening drill</a>.</p></section>
+<script src="/gambits/chess-0.10.3.js"></script>
+<script src="/gambits/data.js"></script>
+<script src="/gambits/bot.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),KEY='gambits-checkmates-v1',WORTH={p:1,n:3,b:3,r:5,q:9,k:0};
+const NAMES={p:'pawn',n:'knight',b:'bishop',r:'rook',q:'queen',k:'king'},SIDE={w:'White',b:'Black'},other=c=>c==='w'?'b':'w';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const PATTERN={smotheredMate:'Smothered mate: its own pieces trap the king.',backRankMate:'Back-rank mate: stuck behind its own pawns.',epauletteMate:'Epaulette mate: blocked in on both shoulders.',operaMate:'Opera mate: rook and bishop, like Morphy at the opera.',pillsburysMate:'Pillsbury’s mate.',arabianMate:'Arabian mate: rook in the corner, knight on guard.',anastasiaMate:'Anastasia’s mate: knight and rook against the edge.',bodenMate:'Boden’s mate: two bishops criss-cross.',doubleBishopMate:'Double bishop mate.',hookMate:'Hook mate.',cornerMate:'Corner mate.',dovetailMate:'Dovetail mate.',swallowstailMate:'Swallow’s tail mate.',blindSwineMate:'Two rooks on the seventh: “blind swine”.',morphysMate:'Morphy’s mate.',triangleMate:'Triangle mate.',killBoxMate:'Kill box mate.'};
+const ROOMS={mate1:{t:'Checkmate in one',win:'Checkmate!'},free:{t:'Take the free piece'},mate2:{t:'Checkmate in two',win:'Checkmate!'}};
+const fresh=n=>({n,g:{},z:{}});
+let store={};try{store=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+if(!Array.isArray(store.players)||!store.players.length)store={players:[fresh('Player 1')],cur:0,room:'gambits',gid:'alien',mode:'trap',arrows:'on',level:'0',lv:{}};
+if(!store.players[store.cur])store.cur=0;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch{}};
+const me=()=>store.players[store.cur];
+
+let g=new Chess(),els={},sel=null,lastM=null,view='w',turnUser='w',live=false,timer=0,look=null,arrowMove=null,onMove=null,token=0;
+const files='abcdefgh',svg=c=>'<svg viewBox="0 0 45 45">'+PIECES[c]+'</svg>';
+const xy=s=>{const f=files.indexOf(s[0]),r=8-s[1];return view==='b'?[7-f,7-r]:[f,r]},at=(x,y)=>view==='b'?files[7-x]+(y+1):files[x]+(8-y);
+const place=(e,s)=>{const[x,y]=xy(s);e.style.transform=`translate(${x*100}%,${y*100}%)`},sqEl=s=>$('squares').querySelector(`[data-s="${s}"]`);
+const say=(t,c='')=>{$('say').textContent=t;$('say').className=c};
+const later=(f,ms)=>{clearTimeout(timer);const k=token;timer=setTimeout(()=>k===token&&f(),ms)};
+const mv=u=>({from:u.slice(0,2),to:u.slice(2,4),promotion:u[4]||'q'});
+
+function setup(fen,v){
+  token++;clearTimeout(timer);view=v;g=new Chess();if(fen)g.load(fen);sel=null;lastM=null;look=null;arrowMove=null;live=false;
+  let h='';for(let y=0;y<8;y++)for(let x=0;x<8;x++){const s=at(x,y);h+=`<button data-s="${s}" class="${(x+y)%2?'d':''}">${y===7?`<i class="f">${s[0]}</i>`:''}${x===0?`<i class="r">${s[1]}</i>`:''}</button>`}
+  $('squares').innerHTML=h;rebuild();paint();
+}
+function rebuild(){els={};$('pieces').innerHTML='';g.board().forEach((r,y)=>r.forEach((p,x)=>{if(!p)return;const s=files[x]+(8-y),e=document.createElement('div');e.className='pc';e.innerHTML=svg(p.color+p.type);place(e,s);els[s]=e;$('pieces').append(e)}))}
+function push(m,quick){
+  const v=g.move(m);if(!v)return null;const e=els[v.from],cs=v.flags.includes('e')?v.to[0]+v.from[1]:v.to;
+  if(els[cs]&&els[cs]!==e){els[cs].remove();delete els[cs]}
+  if(e){delete els[v.from];els[v.to]=e;if(quick)e.classList.add('drag');place(e,v.to);if(quick)requestAnimationFrame(()=>e.classList.remove('drag'));if(v.promotion)e.innerHTML=svg(v.color+v.promotion)}
+  if(/[kq]/.test(v.flags)){const r=v.to[1],k=v.flags.includes('k'),f=(k?'h':'a')+r,t=(k?'f':'d')+r;if(els[f]){els[t]=els[f];delete els[f];place(els[t],t)}}
+  lastM=v;sel=null;look=null;arrowMove=null;
+  if(g.in_checkmate())for(const s in els){const p=g.get(s);if(p&&p.type==='k'&&p.color===g.turn())els[s].classList.add('fell')}
+  paint();return v;
+}
+function paint(){
+  const dots=sel?g.moves({square:sel,verbose:true}):[];
+  for(const b of $('squares').children){const s=b.dataset.s,p=g.get(s),d=dots.find(m=>m.to===s);
+    b.classList.toggle('last',!!lastM&&(s===lastM.from||s===lastM.to));b.classList.toggle('sel',s===sel);b.classList.toggle('look',s===look);
+    b.classList.toggle('dot',!!d);b.classList.toggle('cap',!!d&&!!p);b.setAttribute('aria-label',s+(p?`, ${SIDE[p.color].toLowerCase()} ${NAMES[p.type]}`:''))}
+  $('arrow').innerHTML=arrowMove?arrow(arrowMove):'';
+}
+function arrow(m){const[a,b]=xy(m.from),[c,d]=xy(m.to),x1=a+.5,y1=b+.5,x2=c+.5,y2=d+.5,l=Math.hypot(x2-x1,y2-y1),u=(x2-x1)/l,v=(y2-y1)/l,hx=x2-u*.42,hy=y2-v*.42;
+  return `<path d="M${x1+u*.28} ${y1+v*.28}L${hx} ${hy}" stroke="#ff6f59" stroke-width=".18" stroke-linecap="round"/><path d="M${x2-u*.05} ${y2-v*.05}L${hx-v*.26} ${hy+u*.26}L${hx+v*.26} ${hy-u*.26}Z" fill="#ff6f59"/>`}
+const mineNow=()=>live&&g.turn()===turnUser;
+function attempt(from,to,quick){
+  if(!mineNow())return false;const t=new Chess(g.fen()),m=t.move({from,to,promotion:'q'});
+  if(!m){sel=null;paint();return false}
+  sel=null;const ok=onMove(m,t,quick);
+  if(!ok){paint();const q=sqEl(to);q.classList.add('bad');setTimeout(()=>q.classList.remove('bad'),400)}
+  return ok;
+}
+function tap(s){if(!mineNow())return;const p=g.get(s),own=p&&p.color===g.turn();if(sel&&sel!==s&&!own){attempt(sel,s);return}sel=own&&sel!==s?s:null;paint()}
+let dr=null;const spot=e=>{const r=$('board').getBoundingClientRect(),x=(e.clientX-r.left)/r.width*8,y=(e.clientY-r.top)/r.height*8;return{x,y,s:x>=0&&x<8&&y>=0&&y<8?at(x|0,y|0):null}};
+$('board').addEventListener('pointerdown',e=>{if(e.button)return;const q=spot(e);if(!q.s)return;const p=g.get(q.s),own=p&&p.color===g.turn()&&mineNow();
+  dr={s:q.s,own,was:sel===q.s,moved:false,x:e.clientX,y:e.clientY,el:own?els[q.s]:null,k:token};try{$('board').setPointerCapture(e.pointerId)}catch{}
+  if(own&&sel!==q.s){sel=q.s;paint()}});
+$('board').addEventListener('pointermove',e=>{if(!dr||!dr.own||dr.k!==token)return;if(!dr.moved&&Math.hypot(e.clientX-dr.x,e.clientY-dr.y)<6)return;dr.moved=true;const q=spot(e);dr.el.classList.add('drag');dr.el.style.transform=`translate(${(q.x-.5)*100}%,${(q.y-.5)*100}%)`});
+const drop=e=>{if(!dr)return;const d=dr;dr=null;if(d.k!==token)return;if(d.el)d.el.classList.remove('drag');
+  if(e.type==='pointercancel'){if(d.el)place(d.el,d.s);return}const q=spot(e);
+  if(d.moved){const ok=q.s&&q.s!==d.s&&attempt(d.s,q.s,true);if(!ok&&els[d.s]===d.el)place(d.el,d.s);return}
+  if(d.own){if(d.was){sel=null;paint()}}else tap(d.s)};
+$('board').addEventListener('pointerup',drop);$('board').addEventListener('pointercancel',drop);
+$('squares').addEventListener('click',e=>{if(e.detail===0){const b=e.target.closest('button');if(b)tap(b.dataset.s)}});
+
+const seg=(id,o,val,fn)=>{$(id).hidden=!o;if(!o)return;$(id).innerHTML=o.map(x=>`<button data-v="${x[0]}" aria-pressed="${x[0]===String(val)}">${esc(x[1])}</button>`).join('');$(id).onclick=e=>{const b=e.target.closest('button');if(b)fn(b.dataset.v)}};
+const acts=a=>{$('acts').innerHTML='';for(const[t,f,go]of a){const b=document.createElement('button');b.textContent=t;if(go)b.className='go';b.onclick=f;$('acts').append(b)}};
+
+// ---------- gambits
+let G,line,ply,tries;
+const gprog=()=>me().g[G.id]=me().g[G.id]||{trap:0,beat:0,won:0};
+function gambits(){
+  G=GAMBITS.find(x=>x.id===store.gid)||GAMBITS[0];$('name').textContent=G.name;
+  $('sub').textContent=G.by;$('pick').hidden=$('meter').hidden=false;$('dots').hidden=true;
+  $('meter').querySelector('b').style.left=Math.max(4,Math.min(96,(G.v+300)/400*100))+'%';
+  $('verdict').textContent=G.v>=0?'Actually decent':G.v>-60?'About even':`About ${(-G.v/100).toFixed(1)} pawns bad`;
+  seg('mode',[['trap',G.id==='bong'?'Play it':'Spring the trap'],['beat','Beat it'],['play','Play it out']],store.mode,v=>{store.mode=v;save();gambits()});
+  if(store.mode==='play')seg('opt',[['0','Easy'],['1','Medium'],['2','Hard']],store.level,v=>{store.level=v;save();gambits()});
+  else seg('opt',[['on','Show arrows'],['off','From memory']],store.arrows,v=>{store.arrows=v;save();gambits()});
+  cards();store.mode==='play'?playOut(G.side):runLine();
+}
+function runLine(){
+  line=G[store.mode];const us=store.mode==='trap'?G.side:other(G.side);turnUser=us;setup(null,us);ply=0;tries=0;onMove=lineMove;line.u=line.m.split(' ');
+  acts([['Hint',lineHint],['Start over',runLine]]);say(store.mode==='trap'?G.pitch:`Now you’re on the other side. Here’s how to beat the ${G.name}.`);later(lineStep,store.mode==='trap'?1500:1700);
+}
+function lineStep(){
+  if(ply>=line.u.length)return lineDone();
+  const n=mv(line.u[ply]);
+  if(g.turn()===turnUser){live=true;tries=0;if(store.arrows==='on'){arrowMove=n;paint()}if(!line.n[ply]&&store.arrows!=='on')say('Your move.')}
+  else{live=false;later(()=>{push(n);after()},line.n[ply]?1500:550)}
+}
+function after(){ply++;const t=line.n[ply];if(t)say(t);if(ply>=line.u.length){if(!t)say('That’s the whole idea. From here, just play chess.');return lineDone()}lineStep()}
+function lineMove(m,t,quick){
+  const n=mv(line.u[ply]);if(m.from===n.from&&m.to===n.to){live=false;push(m,quick);after();return true}
+  tries++;if(tries>1){arrowMove=n;say('Follow the arrow.','no')}else say(`Not ${m.san}. That’s a different idea. Try again.`,'no');return false;
+}
+function lineHint(){if(!mineNow())return;const n=mv(line.u[ply]);if(tries<1){tries=1;look=n.from;paint();say(`Move the ${NAMES[g.get(n.from).type]}.`)}else{tries=2;arrowMove=n;paint()}}
+function lineDone(){
+  live=false;const p=gprog();p[store.mode]++;save();cards();players();$('say').className='yes';
+  acts(store.mode==='trap'?[['Again',runLine],['Play it out',()=>{store.mode='play';save();gambits()},1]]:[['Again',runLine],['Next gambit',nextG,1]]);
+}
+function nextG(){const i=GAMBITS.indexOf(G);store.gid=GAMBITS[(i+1)%GAMBITS.length].id;store.mode='trap';save();gambits()}
+function playOut(us){
+  const u=G.trap.m.split(' ').slice(0,G.start);turnUser=us;setup(null,us);for(const x of u)g.move(mv(x));lastM=g.history({verbose:true}).pop();rebuild();paint();
+  onMove=(m,t,q)=>{live=false;push(m,q);next();return true};
+  const buttons=()=>acts([['Take back',()=>{if(!live&&!g.game_over())return;const min=u.length+(g.turn()===us&&(u.length%2===0)===(us==='w')?0:1);let n=g.history().length;if(n<=min)return;token++;clearTimeout(timer);g.undo();if(g.turn()!==us&&g.history().length>u.length)g.undo();if(g.turn()!==us){next();return}lastM=g.history({verbose:true}).pop();sel=null;rebuild();paint();live=true;say('Taken back. Try something else.')}],['Swap sides',()=>playOut(other(us))],['New game',()=>playOut(us)]]);
+  const next=()=>{
+    if(g.game_over()){live=false;const won=g.in_checkmate()&&g.turn()!==us;if(won&&us===G.side){gprog().won++;save();cards();players()}
+      say(g.in_checkmate()?(won?`Checkmate! You beat the computer${us===G.side?` with the ${G.name}`:''}.`:'Checkmate. The computer got you this time.'):g.in_stalemate()?'Stalemate: no legal moves and no check, so it’s a draw.':'It’s a draw.',won?'yes':'no');
+      acts([['Take back',$('acts').firstChild.onclick],['New game',()=>playOut(us),1]]);return}
+    if(g.turn()===us){live=true;paint();return}
+    say('The computer is thinking…');later(()=>{const m=reply();push(m);if(!g.game_over())say(`${lastM.san}.${g.in_check()?' Check!':''} Your move.`);next()},450);
+  };
+  const reply=()=>{const h=g.history({verbose:true}).map(m=>m.from+m.to),lv=+store.level,follow=k=>{const w=G[k].m.split(' ');return h.length<w.length&&h.every((x,i)=>x===w[i].slice(0,4))?mv(w[h.length]):null};
+    const t=follow('trap'),b=follow('beat');if(us===G.side){if(t&&Math.random()<[.8,.35,0][lv])return t;if(b&&lv===2)return b}else if(t&&Math.random()<.8)return t;
+    return BOT.pick(g,lv)};
+  buttons();say(`You have the ${SIDE[us].toLowerCase()} pieces. ${us===G.side?`The ${G.name} is on the board.`:`The computer just played the ${G.name}.`}`);next();if(g.turn()===us)say(`You have the ${SIDE[us].toLowerCase()} pieces. Your move.`);
+}
+function cards(){$('cards').innerHTML=GAMBITS.map(x=>{const p=me().g[x.id]||{trap:0,beat:0,won:0};return`<button data-id="${x.id}" class="${x.id===G.id?'on':''}"><b>${esc(x.name)}</b><span>${esc(x.pitch)}</span><em class="${p.won?'got':''}">${p.won?`${p.won} won`:p.trap||p.beat?'Learned':SIDE[x.side]}</em></button>`}).join('')}
+$('cards').onclick=e=>{const b=e.target.closest('button');if(!b)return;store.gid=b.dataset.id;if(store.mode==='beat')store.mode='trap';save();gambits();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+
+// ---------- puzzles
+let Z,queue,done1,cur,clean,stage,hints;
+const zkey=()=>store.room+'-'+(store.lv[store.room]||0),zp=()=>me().z[zkey()]=me().z[zkey()]||{at:0,miss:[],ok:0,seen:0};
+function puzzles(){
+  const lv=store.lv[store.room]||0;Z=PUZZLES[store.room][lv]||PUZZLES[store.room][0];$('name').textContent=ROOMS[store.room].t;$('pick').hidden=$('meter').hidden=true;$('dots').hidden=false;
+  seg('mode',PUZZLES[store.room].map((_,i)=>[String(i),i?`Level ${i+1}`:'Level 1']),lv,v=>{store.lv[store.room]=+v;save();puzzles()});seg('opt',null);round();
+}
+function round(){ // ten at a time: old misses first, then new ones
+  const p=zp(),q=p.miss.filter(i=>Z[i]).slice(0,4);let k=p.at;while(q.length<10){const i=k++%Z.length;if(!q.includes(i))q.push(i)}
+  queue=q.map(i=>({i}));p.next=k%Z.length;done1=[];cur=0;load();
+}
+function load(){
+  const it=queue[cur];if(!it)return roundDone();const z=Z[it.i],t=new Chess(z.f);t.move(mv(z.p));turnUser=t.turn();clean=!it.again;stage=0;hints=0;onMove=puzzleMove;
+  setup(z.f,turnUser);dots();$('sub').textContent=`You are ${SIDE[turnUser]}. Take all the time you want.`;acts([['Hint',puzzleHint],['Skip',()=>{fail();cur++;load()}]]);
+  say(it.again?'This one again. You’ve seen it before.':'Watch their move…');later(()=>{push(mv(z.p));live=true;say(store.room==='free'?'They left something hanging. Take it.':store.room==='mate1'?'Find the checkmate.':'Checkmate in two moves. Find the first one.')},750);
+}
+const again=()=>queue.slice(cur+1).some(x=>x.i===queue[cur].i);
+function fail(){if(clean){clean=false;done1[cur]='n';const p=zp(),i=queue[cur].i;if(!p.miss.includes(i))p.miss.push(i);if(!again())queue.splice(Math.min(queue.length,cur+4),0,{i,again:1});save();dots()}}
+function dots(){const base=queue.filter(x=>!x.again).length;let h='';queue.forEach((x,j)=>{if(x.again&&j!==cur)return;h+=`<i class="${done1[j]||''} ${j===cur?'c':''}"></i>`});$('dots').innerHTML=h+`<span>${Math.min(base,queue.slice(0,cur+1).filter(x=>!x.again).length)} of ${base}</span>`}
+function whyNotMate(t){
+  if(!t.in_check())return'That isn’t check, so it can’t be checkmate. Look at every check first.';
+  const r=t.moves({verbose:true}),to=t.history({verbose:true}).pop().to,x=r.find(m=>m.to===to);
+  if(x)return`Check, but the ${NAMES[x.piece]} on ${x.from} can just take it.`;const k=r.find(m=>m.piece==='k');if(k)return`Check, but the king slips away to ${k.to}.`;return`Check, but the ${NAMES[r[0].piece]} can block on ${r[0].to}.`;
+}
+function puzzleMove(m,t,quick){
+  const z=Z[queue[cur].i],room=store.room;
+  if(room==='mate1'||(room==='mate2'&&stage===1)){if(t.in_checkmate()){live=false;push(m,quick);solved(`Checkmate! ${PATTERN[z.t]||''}`);return true}fail();say(whyNotMate(t),'no');return false}
+  const s=mv(z.s[0]),hit=m.from===s.from&&m.to===s.to;
+  if(room==='free'){if(hit){live=false;push(m,quick);solved(`Yes! You win the ${z.v}.`);return true}
+    fail();const back=t.moves({verbose:true}).find(x=>x.to===m.to);
+    say(!m.captured?'That doesn’t take anything. Look for a piece nobody is guarding.':back?`You take a ${NAMES[m.captured]}, but the ${NAMES[back.piece]} on ${back.from} takes back.`:WORTH[m.captured]<WORTH[{knight:'n',bishop:'b',rook:'r',queen:'q'}[z.v]]?`You’d win a ${NAMES[m.captured]}. There’s something bigger.`:'Careful, that one has a catch. There’s a better capture.','no');return false}
+  if(hit){live=false;push(m,quick);say('Good. Now finish it.');stage=1;hints=0;later(()=>{push(mv(z.s[1]));live=true},700);return true}
+  fail();say('Not the one. Which move leaves the king with nowhere to go?','no');return false;
+}
+function puzzleHint(){
+  if(!mineNow())return;const z=Z[queue[cur].i],s=mv(store.room==='mate2'&&stage===1?z.s[2]:z.s[0]);fail();hints++;
+  if(hints===1){if(store.room==='free'){look=s.to;paint();say(`Look at their ${z.v}. Who is guarding it?`)}else{const n=g.moves().filter(x=>/[+#]/.test(x)).length;say(n>1?`There are ${n} checks here. Try each one in your head.`:'There is only one check here.')}}
+  else if(hints===2){look=s.from;paint();say(`Use the ${NAMES[g.get(s.from).type]} on ${s.from}.`)}else{arrowMove=s;paint();say('Follow the arrow.')}
+}
+function solved(t){
+  const p=zp(),i=queue[cur].i;p.seen++;if(clean){p.ok++;done1[cur]='y'}else if(queue[cur].again)p.miss=p.miss.filter(x=>x!==i);
+  if(clean)p.miss=p.miss.filter(x=>x!==i);save();dots();players();say(t.trim(),'yes');acts([['Next',()=>{cur++;load()},1]]);
+}
+function roundDone(){
+  const n=done1.filter(x=>x==='y').length,p=zp();p.at=p.next;save();$('sub').textContent='Round finished';live=false;
+  say(n===10?'Ten out of ten, first try. Try the next level.':`${n} of 10 on the first try.${p.miss.length?' The missed ones come back next round.':''}`,'yes');acts([['Another round',round,1]]);
+}
+
+// ---------- players and rooms
+function players(){$('players').innerHTML=store.players.map((p,i)=>{const s=k=>Object.keys(p.z).filter(x=>x.startsWith(k)).reduce((a,x)=>a+p.z[x].ok,0);
+  return`<button data-i="${i}" aria-pressed="${i===store.cur}"><b>${esc(p.n)}</b><span><strong>${s('mate')}</strong>mates</span><span><strong>${s('free')}</strong>free pieces</span><span><strong>${Object.values(p.g).reduce((a,x)=>a+x.won,0)}</strong>gambit wins</span></button>`}).join('')}
+$('players').onclick=e=>{const b=e.target.closest('button');if(b){store.cur=+b.dataset.i;save();go()}};
+$('add').onsubmit=e=>{e.preventDefault();const n=$('newname').value.trim();if(!n)return;const f=store.players[0];
+  if(store.players.length===1&&f.n==='Player 1'&&!Object.keys(f.g).length&&!Object.keys(f.z).length)f.n=n;else{store.players.push(fresh(n));store.cur=store.players.length-1}$('newname').value='';save();go()};
+function go(){for(const b of $('rooms').children)b.setAttribute('aria-pressed',b.dataset.v===store.room);players();store.room==='gambits'?gambits():puzzles()}
+$('rooms').onclick=e=>{const b=e.target.closest('button');if(b){store.room=b.dataset.v;save();go()}};
+if(!PUZZLES[store.room])store.room='gambits';go();
+}
+</script></body></html>
